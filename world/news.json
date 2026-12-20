@@ -1,0 +1,30 @@
+{
+  "stories": [
+    {
+      "headline": "US defense legislation stalls in the Senate",
+      "summary": "A final attempt to advance the annual defense-policy bill failed early Sunday, falling four votes short of the 60 required. The accessible WSJ excerpt says the bill included troop pay raises and long-term ammunition agreements.",
+      "category": "US Politics · Excerpt only",
+      "publisher": "WSJ",
+      "source_url": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Senate backs chip export limits",
+      "summary": "Lawmakers approved restrictions on advanced AI chips and manufacturing equipment exports, urging the House to act.",
+      "category": "Technology",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Analysis: AI ambitions outpace international safeguards",
+      "summary": "Benjamin Wallace-Wells examines G20 leaders' enthusiasm for AI investment alongside warnings about its risks. His commentary argues that slow international negotiations struggle to match technological change.",
+      "category": "World · Analysis",
+      "publisher": "The New Yorker",
+      "source_url": "https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai",
+      "published_date": "2026-12-20"
+    }
+  ],
+  "notice": "First edition: three accessible reports. New York Times access was unavailable; no NYT summary is included. WSJ summary uses its accessible excerpt.",
+  "updated_at_utc": "2026-12-20T18:28:37.972Z"
+}
