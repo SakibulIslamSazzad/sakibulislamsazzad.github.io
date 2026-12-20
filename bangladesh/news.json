@@ -1,0 +1,27 @@
+{
+  "stories": [
+    {
+      "headline": "Government plans firmer response to violence in Gopalganj and neighbouring districts",
+      "summary": "Prothom Alo reports that the government has decided to take a tougher approach following violent incidents involving the Awami League, whose activities are banned. The home minister said law enforcement would take lawful measures to protect people and property.",
+      "category": "Politics",
+      "source_url": "https://en.prothomalo.com/bangladesh/kyl3mgak4e",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Cold wave affects 16 districts; Rajshahi records 8.5°C",
+      "summary": "On 19 December, the cold wave extended to 16 districts, including all eight districts of Rangpur division. The Meteorological Department recorded the country's lowest temperature in Rajshahi, while Dhaka's minimum edged up to 13.5°C.",
+      "category": "Environment",
+      "source_url": "https://en.prothomalo.com/environment/climate-change/jh9tz95zog",
+      "published_date": "2026-12-19"
+    },
+    {
+      "headline": "Chattogram authorities move to collect unpaid government vehicle tolls",
+      "summary": "Prothom Alo reports that roughly 350,000 vehicles used Chattogram's elevated expressway without paying tolls over 22 months. A ministry meeting decided that government vehicles, except those carrying the president, must pay, with departments billed later when necessary.",
+      "category": "Infrastructure",
+      "source_url": "https://en.prothomalo.com/bangladesh/huhpwmpvci",
+      "published_date": "2026-12-19"
+    }
+  ],
+  "notice": "First edition: three verified reports from 19–20 December. Prothom Alo English used where Bengali article extraction was unavailable.",
+  "updated_at_utc": "2026-12-20T18:25:34.898Z"
+}
