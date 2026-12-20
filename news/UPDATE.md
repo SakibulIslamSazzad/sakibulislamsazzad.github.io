@@ -24,6 +24,6 @@ World stories also require publisher, one of WSJ, The New York Times, The Washin
 
 ## Appearance
 
-Times New Roman throughout. Bangladesh story headlines red (#b22222), summaries green (#006400). Other labels and world news text black. Keep these styles when updating content.
+Times New Roman throughout. Bangladesh story headlines red (#F42A41), summaries green (#006A4E). Other labels and world news text black. Keep these styles when updating content.
 
 Keep the reader interface minimal: no promotional taglines, introductory paragraphs, edition setup notes, source-list footer or disclaimer footer. Coverage notices remain in news.json for audit and should be included in the owner's update notification; they are not displayed in the page's status line. Preserve story source links, dates, search and filters.
