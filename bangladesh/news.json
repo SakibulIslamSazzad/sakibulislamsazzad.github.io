@@ -1,27 +1,62 @@
 {
+  "updated_at_utc": "2026-12-21T01:00:22Z",
+  "notice": "Eight verified Prothom Alo Bengali reports published on 20 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback was needed.",
   "stories": [
     {
-      "headline": "Government plans firmer response to violence in Gopalganj and neighbouring districts",
-      "summary": "Prothom Alo reports that the government has decided to take a tougher approach following violent incidents involving the Awami League, whose activities are banned. The home minister said law enforcement would take lawful measures to protect people and property.",
-      "category": "Politics",
-      "source_url": "https://en.prothomalo.com/bangladesh/kyl3mgak4e",
+      "headline": "Missing one-month-old found dead; police question mother and step-grandmother",
+      "summary": "Police recovered one-month-old Mahima's body from a pond beside her Chandpur home three days after she disappeared. Officers said the mother and step-grandmother were being questioned and that the cause and motive remained under investigation.",
+      "category": "Crime",
+      "source_url": "https://www.prothomalo.com/bangladesh/district/swhqhckb32",
       "published_date": "2026-12-20"
     },
     {
-      "headline": "Cold wave affects 16 districts; Rajshahi records 8.5°C",
-      "summary": "On 19 December, the cold wave extended to 16 districts, including all eight districts of Rangpur division. The Meteorological Department recorded the country's lowest temperature in Rajshahi, while Dhaka's minimum edged up to 13.5°C.",
-      "category": "Environment",
-      "source_url": "https://en.prothomalo.com/environment/climate-change/jh9tz95zog",
-      "published_date": "2026-12-19"
+      "headline": "Medical and dental admission results released; 47.3% pass",
+      "summary": "The 2026–27 MBBS and BDS admission results were released on Sunday, with 47.3% of candidates passing. Prothom Alo reported that women made up the larger share of successful candidates.",
+      "category": "Education",
+      "source_url": "https://www.prothomalo.com/education/examination/9ta7anvjmw",
+      "published_date": "2026-12-20"
     },
     {
-      "headline": "Chattogram authorities move to collect unpaid government vehicle tolls",
-      "summary": "Prothom Alo reports that roughly 350,000 vehicles used Chattogram's elevated expressway without paying tolls over 22 months. A ministry meeting decided that government vehicles, except those carrying the president, must pay, with departments billed later when necessary.",
-      "category": "Infrastructure",
-      "source_url": "https://en.prothomalo.com/bangladesh/huhpwmpvci",
-      "published_date": "2026-12-19"
+      "headline": "Dhaka to add 23 routes to single-company bus system from 1 January",
+      "summary": "Authorities decided to introduce the 'one route, one company' model on 23 more Dhaka bus routes from 1 January, expanding the system to 30 routes. The DMP commissioner also set requirements for designated stops, salaried drivers, bus colours and automatic doors.",
+      "category": "Transport",
+      "source_url": "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Masked group searches Rajshahi University teacher's home and allegedly threatens another",
+      "summary": "University officials confirmed that masked men entered one teacher's residence after allegedly pointing a pistol at a guard, searched the rooms and fired two blank shots, according to witnesses. A second teacher later reported receiving a phone threat; the university said police-assisted investigation would follow.",
+      "category": "Crime",
+      "source_url": "https://www.prothomalo.com/bangladesh/district/d0zc935wva",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "PBI account details how a 2015 trunk murder was solved six years later",
+      "summary": "The Police Bureau of Investigation said a missing-person report helped identify a woman whose body was found in a bus luggage trunk in 2015. Investigators arrested her alleged partner in 2021; PBI says he confessed before a court, while Prothom Alo could not obtain comment from his side.",
+      "category": "Crime",
+      "source_url": "https://www.prothomalo.com/bangladesh/crime/d3jhfvuk9u",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Unlicensed Cumilla brick kiln accused of occupying a government school field",
+      "summary": "Prothom Alo found a brick kiln operating without a licence or environmental clearance and using part of a government primary school's field for materials and facilities. A local BNP leader acknowledged supervising the kiln; officials said they would verify the land records and take action.",
+      "category": "Environment",
+      "source_url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Six arrested after 2027 government textbooks found hidden at Gazipur paper mill",
+      "summary": "Police arrested six people after free government textbooks for the 2027 school year were recovered from a paper mill in Sreepur. DMP said 5,275 kilograms of books were concealed among paper stacks; a district inquiry was ordered to report within 72 hours.",
+      "category": "Education",
+      "source_url": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Prime minister pledges judicial independence and expanded digital court services",
+      "summary": "At the Bangladesh Judicial Service Association's annual conference, Prime Minister Tarique Rahman said the government would strengthen judicial independence and administrative and financial autonomy. He also called for wider use of e-filing, digital case management, virtual hearings and digital evidence storage.",
+      "category": "Governance",
+      "source_url": "https://www.prothomalo.com/bangladesh/vh2m3jj3ea",
+      "published_date": "2026-12-20"
     }
-  ],
-  "notice": "First edition: three verified reports from 19–20 December. Prothom Alo English used where Bengali article extraction was unavailable.",
-  "updated_at_utc": "2026-12-20T18:25:34.898Z"
+  ]
 }
