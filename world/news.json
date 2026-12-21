@@ -1,30 +1,86 @@
 {
+  "updated_at_utc": "2026-12-21T12:00:15Z",
+  "notice": "Coverage window: December 20–21, 2026. The New York Times was inaccessible because of robots restrictions, so no Times story is summarized. Fresh WSJ access was limited; its Nvidia item is labeled excerpt only. Coverage is therefore weighted toward accessible Washington Post reporting. The New Yorker item is analysis/commentary.",
   "stories": [
     {
-      "headline": "US defense legislation stalls in the Senate",
-      "summary": "A final attempt to advance the annual defense-policy bill failed early Sunday, falling four votes short of the 60 required. The accessible WSJ excerpt says the bill included troop pay raises and long-term ammunition agreements.",
-      "category": "US Politics · Excerpt only",
-      "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b",
+      "headline": "Senate ends its session without advancing the annual defense bill",
+      "summary": "The Senate adjourned early Sunday after failing to move a $1.15 trillion Pentagon policy bill, breaking a long-running annual pattern. It separately passed legislation reshaping college-sports transfer and athlete-pay rules.",
+      "category": "US Politics",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/20/senate-punts-defense-bill-passes-college-sports-measure-it-wraps-up-work/",
       "published_date": "2026-12-20"
     },
     {
-      "headline": "Senate backs chip export limits",
-      "summary": "Lawmakers approved restrictions on advanced AI chips and manufacturing equipment exports, urging the House to act.",
-      "category": "Technology",
+      "headline": "Senate approves tighter controls on advanced-chip exports",
+      "summary": "A bipartisan Senate measure would restrict advanced AI chips and manufacturing equipment from reaching China and other countries of concern. Senators urged the House to take up similar legislation.",
+      "category": "Technology · US Politics",
       "publisher": "The Washington Post",
       "source_url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
       "published_date": "2026-12-20"
     },
     {
-      "headline": "Analysis: AI ambitions outpace international safeguards",
-      "summary": "Benjamin Wallace-Wells examines G20 leaders' enthusiasm for AI investment alongside warnings about its risks. His commentary argues that slow international negotiations struggle to match technological change.",
-      "category": "World · Analysis",
+      "headline": "French cost-of-living protests bring mass arrests and holiday disruption",
+      "summary": "France's interior minister said police arrested more than 650 people as roughly 73,000 demonstrated against rising costs. Tear gas was used in some areas, while retailers reported a sharp drop in sales on the final Saturday before Christmas.",
+      "category": "World",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Hezbollah rally intensifies Lebanon's confrontation over its arsenal",
+      "summary": "Tens of thousands rallied in Beirut against a judicial referral involving an explosives-smuggling case that could reach senior Hezbollah members. The protest followed road blockages, clashes and disruption of access to the city's garbage dump; later gunfire killed one supporter.",
+      "category": "World",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Rubio says Washington will press for political change in Cuba",
+      "summary": "Secretary of State Marco Rubio called Cuba a failed state and said the United States would seek to accelerate political change. He described the process as gradual, amid an economic crisis worsened by an effective US oil blockade and longstanding sanctions.",
+      "category": "World · US Foreign Policy",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/20/rubio-brands-cuba-failed-state-says-us-will-accelerate-change/",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Armed groups complicate US hopes for Venezuelan gold investment",
+      "summary": "The Trump administration wants to attract investment in Venezuela's gold resources, but researchers and security analysts say armed groups dominate much of the mining region. Illegal mining has expanded in protected areas since Nicolás Maduro's removal in January.",
+      "category": "World · Economy",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/20/trump-wants-venezuela-gold-rush-armed-groups-control-mining-regions/",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "SEC settlement targets gold dealer promoted by members of Trump's family",
+      "summary": "Goldco and its executives agreed to pay $6.1 million in penalties after the SEC alleged that retirees were sold overpriced coins. Former SEC lawyers described the proposed agreement as unusual because none of the money would go directly to investors.",
+      "category": "US Business · Regulation",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/20/trump-promoted-gold-dealer-goldco-reaches-61-million-sec-deal/",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "Analysis: Debt and delays raise doubts about the scale of America's AI boom",
+      "summary": "The Post examines whether delayed data centers, heavier borrowing and weaker-than-expected sales could turn the AI investment surge into a broader economic risk. The piece is analysis rather than a single breaking event.",
+      "category": "Technology · Analysis",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/technology/2026/12/20/economists-fed-are-worried-ai-boom-is-bubble-set-burst/",
+      "published_date": "2026-12-20"
+    },
+    {
+      "headline": "WSJ examines Nvidia's China business and compliance workarounds",
+      "summary": "The accessible WSJ excerpt identifies an investigation into how Nvidia expanded in China through compliance shortcuts and workarounds. The full article text was not accessible, so no additional claims are summarized.",
+      "category": "Technology · Excerpt only",
+      "publisher": "WSJ",
+      "source_url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5",
+      "published_date": "2026-12-21"
+    },
+    {
+      "headline": "Analysis: Global leaders embrace AI investment faster than common safeguards",
+      "summary": "Benjamin Wallace-Wells argues that the G20's enthusiasm for AI growth sits uneasily beside warnings about cyberattacks, autonomous-agent failures and market risk. The commentary concludes that international rulemaking is moving far more slowly than the technology.",
+      "category": "World · Analysis/Commentary",
       "publisher": "The New Yorker",
       "source_url": "https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai",
       "published_date": "2026-12-20"
     }
-  ],
-  "notice": "First edition: three accessible reports. New York Times access was unavailable; no NYT summary is included. WSJ summary uses its accessible excerpt.",
-  "updated_at_utc": "2026-12-20T18:28:37.972Z"
+  ]
 }
