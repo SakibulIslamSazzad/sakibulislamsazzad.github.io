@@ -1,62 +1,69 @@
 {
-  "updated_at_utc": "2026-12-21T01:00:22Z",
-  "notice": "Eight verified Prothom Alo Bengali reports published on 20 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback was needed.",
+  "updated_at_utc": "2026-12-22T01:01:03Z",
+  "notice": "Nine verified Prothom Alo Bengali reports published on 21 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed.",
   "stories": [
     {
-      "headline": "Missing one-month-old found dead; police question mother and step-grandmother",
-      "summary": "Police recovered one-month-old Mahima's body from a pond beside her Chandpur home three days after she disappeared. Officers said the mother and step-grandmother were being questioned and that the cause and motive remained under investigation.",
-      "category": "Crime",
-      "source_url": "https://www.prothomalo.com/bangladesh/district/swhqhckb32",
-      "published_date": "2026-12-20"
+      "headline": "Cyberattacks disrupt digital services across Bangladesh's banking sector",
+      "summary": "Prothom Alo reports that cyberattacks affected several state-owned and private banks, with money taken from some Islami Bank and BDBL customer accounts. Sonali, Rupali, UCB and other banks temporarily suspended or restricted online services while Bangladesh Bank and the national e-government incident-response team issued precautions.",
+      "category": "Banking",
+      "source_url": "https://www.prothomalo.com/business/bank/desher-byaank-khaate-brr-saaibaar-haamlaa",
+      "published_date": "2026-12-21"
     },
     {
-      "headline": "Medical and dental admission results released; 47.3% pass",
-      "summary": "The 2026–27 MBBS and BDS admission results were released on Sunday, with 47.3% of candidates passing. Prothom Alo reported that women made up the larger share of successful candidates.",
+      "headline": "Bangladesh Bank orders transactions halted on accounts with incomplete identity checks",
+      "summary": "Bangladesh Bank directed banks, financial institutions and digital financial-service providers to suspend transactions on accounts with incomplete or unverified KYC records. The regulator said electronic identity verification is mandatory and warned of penalties for noncompliance.",
+      "category": "Banking",
+      "source_url": "https://www.prothomalo.com/business/bank/edr865rvoj",
+      "published_date": "2026-12-21"
+    },
+    {
+      "headline": "Explosives and arson reported across six Dhaka areas; no casualties",
+      "summary": "Cocktails and petrol bombs were thrown in several parts of Dhaka, a parked bus was set alight in Mirpur, and an explosive was directed at BNP leader Gayeshwar Chandra Roy's home. Prothom Alo reported no casualties; residents detained one suspect in Mohammadpur and handed him to police.",
+      "category": "Public Safety",
+      "source_url": "https://www.prothomalo.com/bangladesh/capital/3pt11ivyhr",
+      "published_date": "2026-12-21"
+    },
+    {
+      "headline": "Foreign affairs state minister says Bangladesh–India ties outweigh disputes over wanted figures",
+      "summary": "State Minister for Foreign Affairs Shama Obaed Islam said bilateral relations and the interests of both populations are broader than disputes involving Sheikh Hasina, the Awami League and other accused persons. She said Dhaka and Delhi were discussing conditions for a possible visit by Prime Minister Tarique Rahman, without giving a date.",
+      "category": "Diplomacy",
+      "source_url": "https://www.prothomalo.com/bangladesh/sq0n6xhi31",
+      "published_date": "2026-12-21"
+    },
+    {
+      "headline": "National vitamin A campaign targets 22.7 million children on 29 December",
+      "summary": "The Health Ministry said vitamin A capsules will be offered at 120,000 permanent centres and 500 mobile centres from 8:00 a.m. to 4:00 p.m. on 29 December. The campaign targets about 22.7 million children aged six to 59 months.",
+      "category": "Health",
+      "source_url": "https://www.prothomalo.com/bangladesh/6h5zjvl2ki",
+      "published_date": "2026-12-21"
+    },
+    {
+      "headline": "Government publishes 2027 education calendar with fewer holidays",
+      "summary": "The Education Ministry set 54 institutional holidays excluding weekends for 2027, 13 fewer than in the 2026 calendar. The schedule includes an 18-day Ramadan and Eid break when weekends are counted, and fixes dates for half-yearly, selection and annual examinations.",
       "category": "Education",
-      "source_url": "https://www.prothomalo.com/education/examination/9ta7anvjmw",
-      "published_date": "2026-12-20"
+      "source_url": "https://www.prothomalo.com/education/depnxuhttw",
+      "published_date": "2026-12-21"
     },
     {
-      "headline": "Dhaka to add 23 routes to single-company bus system from 1 January",
-      "summary": "Authorities decided to introduce the 'one route, one company' model on 23 more Dhaka bus routes from 1 January, expanding the system to 30 routes. The DMP commissioner also set requirements for designated stops, salaried drivers, bus colours and automatic doors.",
+      "headline": "Road disruption pushes southbound passengers back to Sadarghat launches",
+      "summary": "Passenger pressure increased at Dhaka's Sadarghat as bus traffic to Barishal and other southern districts was largely halted by road blockades. Travellers reported crowded launch decks and fully booked cabins as they shifted from Padma Bridge road routes to river transport.",
       "category": "Transport",
-      "source_url": "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu",
-      "published_date": "2026-12-20"
+      "source_url": "https://www.prothomalo.com/bangladesh/capital/21x11gluib",
+      "published_date": "2026-12-21"
     },
     {
-      "headline": "Masked group searches Rajshahi University teacher's home and allegedly threatens another",
-      "summary": "University officials confirmed that masked men entered one teacher's residence after allegedly pointing a pistol at a guard, searched the rooms and fired two blank shots, according to witnesses. A second teacher later reported receiving a phone threat; the university said police-assisted investigation would follow.",
-      "category": "Crime",
-      "source_url": "https://www.prothomalo.com/bangladesh/district/d0zc935wva",
-      "published_date": "2026-12-20"
-    },
-    {
-      "headline": "PBI account details how a 2015 trunk murder was solved six years later",
-      "summary": "The Police Bureau of Investigation said a missing-person report helped identify a woman whose body was found in a bus luggage trunk in 2015. Investigators arrested her alleged partner in 2021; PBI says he confessed before a court, while Prothom Alo could not obtain comment from his side.",
-      "category": "Crime",
-      "source_url": "https://www.prothomalo.com/bangladesh/crime/d3jhfvuk9u",
-      "published_date": "2026-12-20"
-    },
-    {
-      "headline": "Unlicensed Cumilla brick kiln accused of occupying a government school field",
-      "summary": "Prothom Alo found a brick kiln operating without a licence or environmental clearance and using part of a government primary school's field for materials and facilities. A local BNP leader acknowledged supervising the kiln; officials said they would verify the land records and take action.",
+      "headline": "Parliamentary caucus urges coordinated response to climate displacement",
+      "summary": "A parliamentary caucus steering committee recommended coordinated, practical and corruption-free field programmes for people displaced within Bangladesh by climate change. The meeting also reviewed an updated draft of the National Strategy on Internal Displacement Management 2027.",
       "category": "Environment",
-      "source_url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
-      "published_date": "2026-12-20"
+      "source_url": "https://www.prothomalo.com/bangladesh/environment/ox49pxbe9k",
+      "published_date": "2026-12-21"
     },
     {
-      "headline": "Six arrested after 2027 government textbooks found hidden at Gazipur paper mill",
-      "summary": "Police arrested six people after free government textbooks for the 2027 school year were recovered from a paper mill in Sreepur. DMP said 5,275 kilograms of books were concealed among paper stacks; a district inquiry was ordered to report within 72 hours.",
-      "category": "Education",
-      "source_url": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
-      "published_date": "2026-12-20"
-    },
-    {
-      "headline": "Prime minister pledges judicial independence and expanded digital court services",
-      "summary": "At the Bangladesh Judicial Service Association's annual conference, Prime Minister Tarique Rahman said the government would strengthen judicial independence and administrative and financial autonomy. He also called for wider use of e-filing, digital case management, virtual hearings and digital evidence storage.",
-      "category": "Governance",
-      "source_url": "https://www.prothomalo.com/bangladesh/vh2m3jj3ea",
-      "published_date": "2026-12-20"
+      "headline": "One killed and two injured after car crashes into Mirpur shop",
+      "summary": "A private car struck two pedestrians and entered a clothing shop in Mirpur's Benarasi Palli, killing a 17-year-old and injuring two people. Police seized the car, detained the driver and said they were checking whether he held a valid licence.",
+      "category": "Accident",
+      "source_url": "https://www.prothomalo.com/bangladesh/capital/xfbynzzyqp",
+      "published_date": "2026-12-21"
     }
   ]
 }
