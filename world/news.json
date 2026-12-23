@@ -1,94 +1,86 @@
 {
-  "updated_at_utc": "2026-12-22T12:01:10Z",
-  "notice": "Primary coverage window: December 21–22, 2026; four substantial Washington Post reports published early December 21 use the permitted 48-hour extension. The New York Times was inaccessible because of robots restrictions. No qualifying new major US/world report from The New Yorker was found in the window. WSJ and Washington Post article text or publisher excerpts were accessible; the credit-markets item is labeled analysis.",
+  "updated_at_utc": "2026-12-23T11:56:42Z",
+  "notice": "Coverage window: December 22–23, 2026. The New York Times was inaccessible because of robots restrictions. No qualifying new major US/world report from The New Yorker was found in the window. WSJ's Trump chip-bill and Emirati crypto items use accessible publisher excerpts and are labeled excerpt only; its sanctions item is analysis.",
   "stories": [
     {
-      "headline": "Trump and Israel's new prime minister prepare for first meeting",
-      "summary": "Donald Trump and Israeli Prime Minister Gadi Eisenkot are due to meet at Mar-a-Lago, with Iran and the stalled Gaza peace plan at the center of their agenda. Eisenkot is seeking a working relationship with Washington while facing violent opposition protests at home.",
+      "headline": "European intelligence services warn Russia's hybrid campaign will intensify",
+      "summary": "European governments expect more sophisticated Russian sabotage, cyberattacks and proxy operations in 2027, including attacks on targets linked to Ukraine's defense. Officials say Moscow is shifting toward higher-impact operations after failing to break European support for Kyiv.",
+      "category": "World · Security",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/23/danger-posed-by-russia-will-intensify-2027-european-governments-say/",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "Trump rules out immediate Iran strike after meeting Eisenkot",
+      "summary": "After meeting Israel's new prime minister, Donald Trump said he had no immediate plan to attack Iran. The leaders also discussed Gaza, Hezbollah, Syria and US aid, while Trump signaled support for Israel's withdrawal from occupied Syrian territory.",
       "category": "World · Diplomacy",
       "publisher": "The Washington Post",
       "source_url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
       "published_date": "2026-12-22"
     },
     {
-      "headline": "Republican-led Congress closes with major priorities unfinished",
-      "summary": "The 119th Congress ended after approving chip-export controls, college-sports rules and other late measures, but failed to pass the annual defense-policy bill or full-year spending legislation. Democrats will take control of both chambers in January.",
-      "category": "US Politics",
+      "headline": "Ukraine's former military chief resigns as ambassador to Britain",
+      "summary": "Valeriy Zaluzhny unexpectedly resigned from his diplomatic post, renewing attention on his strained relationship with President Volodymyr Zelensky. The former armed-forces commander remains popular in Ukraine and is widely viewed as a possible future presidential candidate.",
+      "category": "World · Politics",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/21/gop-controlled-congress-comes-an-uneven-close/",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "Congress sends ban on war and assassination prediction bets to Trump",
-      "summary": "The House approved legislation barring federally regulated prediction markets from offering contracts tied to assassinations, terrorism, military operations and war. The bill had already cleared the Senate and now awaits the president's decision.",
-      "category": "US Politics · Regulation",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "Senior Democrat warns Trump against military action in Cuba without Congress",
-      "summary": "Incoming Senate Armed Services Committee chairman Jack Reed said Cuba presents no imminent threat that would justify bypassing Congress. His warning followed administration statements suggesting intensified pressure on Havana.",
-      "category": "US Politics · Foreign Policy",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/21/top-democrat-says-trump-needs-congresss-approval-any-military-action-cuba/",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "Administration proposes child-care subsidies for some stay-at-home parents",
-      "summary": "A draft HHS rule would let qualifying married couples with one parent at home claim about $9,000 per child from an existing low-income child-care fund. The proposal would take effect after a 60-day comment period and would not increase the program's total funding.",
-      "category": "US Policy · 48-hour extension",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/21/administration-expand-chlld-care-program-stay-at-home-parents/",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "Investigation: Federal equity stakes in private companies expand rapidly",
-      "summary": "A Post review found the administration committed nearly $10.3 billion to equity investments in 42 companies and four funds, with additional proposed or conditional deals. Critics question the legal authority, transparency and conflicts surrounding the strategy; the administration says it supports domestic industry and national security.",
-      "category": "US Government · Investigation · 48-hour extension",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/technology/2026/12/21/inside-trumps-rush-invest-billions-taxpayer-dollars-private-companies/",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "Data-center construction is set to surge despite voter opposition",
-      "summary": "About 500 new US data centers are scheduled to begin operating in 2027, creating a record increase in potential power demand. Many projects were already under construction before voters and incoming state leaders called for pauses, making near-term cancellations difficult.",
-      "category": "Technology · Energy · 48-hour extension",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/technology/interactive/2026/12/21/record-breaking-surge-data-centers-will-power-up-next-year/",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "Capital One agrees to buy Cars.com for $993 million",
-      "summary": "Capital One said it will acquire Cars.com through a $17-per-share tender offer. The bank expects the purchase to expand its dealer network and connect more vehicle shoppers with its growing auto-loan business.",
-      "category": "Business",
-      "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "EU competition officials prepare to review Nvidia's Hugging Face purchase",
-      "summary": "European regulators will screen Nvidia's roughly $13 billion bid for the AI platform Hugging Face. Nvidia must formally notify the European Commission before the review begins and will need approval to complete the acquisition.",
-      "category": "Technology · Regulation",
-      "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "Technology shares weaken after Congress tightens chip-export controls",
-      "summary": "Nasdaq futures fell about 0.95 percent and Nvidia dropped more than 4 percent in early trading after Congress approved new restrictions on advanced-chip and manufacturing-equipment exports. Asian technology markets also declined.",
-      "category": "Markets · Technology",
-      "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/22/ukraines-war-hero-ambassador-uk-resigns-reopening-political-wounds/",
       "published_date": "2026-12-22"
     },
     {
-      "headline": "Analysis: Weak corporate-bond sentiment shadows the technology rally",
-      "summary": "WSJ analysis says stock investors are watching corporate credit because bond markets have not matched recent enthusiasm for technology shares. The divergence is adding concern about financing pressure and the durability of the AI investment boom.",
-      "category": "Markets · Analysis",
-      "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/finance/investing/credit-markets-lack-of-enthusiasm-worries-stock-investors-badd26be",
+      "headline": "China confirms first MERS cases in more than a decade",
+      "summary": "China reported three Middle East respiratory syndrome infections in Urumqi, including one death. None of the patients reported camel contact or recent travel, and health officials are investigating the source while monitoring hundreds of contacts.",
+      "category": "World · Health",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/22/china-reports-first-mers-virus-cases-over-decade/",
       "published_date": "2026-12-22"
+    },
+    {
+      "headline": "China and US allies oppose Washington's new chip-export restrictions",
+      "summary": "Beijing threatened retaliation against congressional legislation tightening advanced-chip controls, while European and Asian partners objected to provisions pressuring them to align their export rules with Washington. The measure awaits presidential action.",
+      "category": "Technology · World Trade",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/national-security/2026/12/22/china-europe-japan-hit-back-us-over-broad-chip-restrictions/",
+      "published_date": "2026-12-22"
+    },
+    {
+      "headline": "Incoming Senate chairman summons Hegseth for Iran-war hearings",
+      "summary": "Sen. Jack Reed said Defense Secretary Pete Hegseth and other senior Pentagon officials will be called to public hearings in January. The inquiry will examine the Iran war and defense contracting after two years without a dedicated public congressional hearing on the conflict.",
+      "category": "US Politics · National Security",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/22/hegseth-summoned-congressional-testimony-iran-war/",
+      "published_date": "2026-12-22"
+    },
+    {
+      "headline": "Trump considers retreat from disputed Red Cross property sale",
+      "summary": "Trump said he might modify or abandon a $25 million sale of the Red Cross's historic Washington headquarters to his presidential-library foundation. Incoming Democratic committee chairs requested records and promised investigations over legality, valuation and potential self-dealing.",
+      "category": "US Politics · Oversight",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
+      "published_date": "2026-12-22"
+    },
+    {
+      "headline": "Trump warns chip-export bill could trigger a trade war",
+      "summary": "In the accessible WSJ excerpt, Trump said the unanimously approved restrictions could damage US chipmakers and provoke a wider trade conflict with China. He said he was reviewing the legislation but did not state whether he would sign or veto it.",
+      "category": "US Politics · Trade · Excerpt only",
+      "publisher": "WSJ",
+      "source_url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "Emirati royal exits investment in Trump-linked crypto company",
+      "summary": "The accessible WSJ excerpt says an Emirati royal withdrew from a high-profile investment in World Liberty Financial ahead of expected Democratic scrutiny. A 49 percent stake was transferred to a trust overseen by a former US senator; the full article text was not accessible.",
+      "category": "Business · US Politics · Excerpt only",
+      "publisher": "WSJ",
+      "source_url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "Analysis: US sanctions are losing leverage over major adversaries",
+      "summary": "WSJ analysis argues that the expanding US sanctions regime has not stopped North Korea's nuclear buildup, Iran's nuclear ambitions, Russia's war in Ukraine or China's access to advanced chips. It describes a decline in the effectiveness of financial isolation and export controls.",
+      "category": "World Economy · Analysis",
+      "publisher": "WSJ",
+      "source_url": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f",
+      "published_date": "2026-12-23"
     }
   ]
 }
