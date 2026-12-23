@@ -1,69 +1,69 @@
 {
-  "updated_at_utc": "2026-12-22T01:01:03Z",
-  "notice": "Nine verified Prothom Alo Bengali reports published on 21 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed.",
+  "updated_at_utc": "2026-12-23T01:02:28Z",
+  "notice": "Nine verified Prothom Alo Bengali reports published on 22 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed.",
   "stories": [
     {
-      "headline": "Cyberattacks disrupt digital services across Bangladesh's banking sector",
-      "summary": "Prothom Alo reports that cyberattacks affected several state-owned and private banks, with money taken from some Islami Bank and BDBL customer accounts. Sonali, Rupali, UCB and other banks temporarily suspended or restricted online services while Bangladesh Bank and the national e-government incident-response team issued precautions.",
+      "headline": "Bangladesh Bank sends inspection teams to investigate cyberattacks at 12 banks",
+      "summary": "Bangladesh Bank formed 12 inspection teams to determine the nature and scale of recent cyberattacks and verify whether customer funds were removed. The central bank said banks had not reported customer losses so far, but the on-site checks would test the accuracy of those reports.",
       "category": "Banking",
-      "source_url": "https://www.prothomalo.com/business/bank/desher-byaank-khaate-brr-saaibaar-haamlaa",
-      "published_date": "2026-12-21"
+      "source_url": "https://www.prothomalo.com/business/bank/75l1bjjxzu",
+      "published_date": "2026-12-22"
     },
     {
-      "headline": "Bangladesh Bank orders transactions halted on accounts with incomplete identity checks",
-      "summary": "Bangladesh Bank directed banks, financial institutions and digital financial-service providers to suspend transactions on accounts with incomplete or unverified KYC records. The regulator said electronic identity verification is mandatory and warned of penalties for noncompliance.",
-      "category": "Banking",
-      "source_url": "https://www.prothomalo.com/business/bank/edr865rvoj",
-      "published_date": "2026-12-21"
-    },
-    {
-      "headline": "Explosives and arson reported across six Dhaka areas; no casualties",
-      "summary": "Cocktails and petrol bombs were thrown in several parts of Dhaka, a parked bus was set alight in Mirpur, and an explosive was directed at BNP leader Gayeshwar Chandra Roy's home. Prothom Alo reported no casualties; residents detained one suspect in Mohammadpur and handed him to police.",
+      "headline": "Incendiary device thrown at former adviser Rizwana Hasan's Dhaka home",
+      "summary": "CCTV footage showed a masked person throwing a device toward Syeda Rizwana Hasan's Central Road residence shortly after 1:00 a.m., setting part of the gate alight. Hasan described it as a petrol bomb and said police responded after she reported the attack; no injuries were reported.",
       "category": "Public Safety",
-      "source_url": "https://www.prothomalo.com/bangladesh/capital/3pt11ivyhr",
-      "published_date": "2026-12-21"
+      "source_url": "https://www.prothomalo.com/bangladesh/capital/w9qgduzi1o",
+      "published_date": "2026-12-22"
     },
     {
-      "headline": "Foreign affairs state minister says Bangladesh–India ties outweigh disputes over wanted figures",
-      "summary": "State Minister for Foreign Affairs Shama Obaed Islam said bilateral relations and the interests of both populations are broader than disputes involving Sheikh Hasina, the Awami League and other accused persons. She said Dhaka and Delhi were discussing conditions for a possible visit by Prime Minister Tarique Rahman, without giving a date.",
-      "category": "Diplomacy",
-      "source_url": "https://www.prothomalo.com/bangladesh/sq0n6xhi31",
-      "published_date": "2026-12-21"
+      "headline": "Court grants four-day remand for journalist J I Mamun in explosives case",
+      "summary": "A Dhaka court placed journalist Zahirul Islam Mamun on four days' remand in a case under anti-terrorism and explosives laws. Police alleged links to a November cocktail explosion, while his lawyer said he was not named in the case filing and argued that investigators had presented no evidence of wrongdoing.",
+      "category": "Justice",
+      "source_url": "https://www.prothomalo.com/bangladesh/zxozfm72jo",
+      "published_date": "2026-12-22"
     },
     {
-      "headline": "National vitamin A campaign targets 22.7 million children on 29 December",
-      "summary": "The Health Ministry said vitamin A capsules will be offered at 120,000 permanent centres and 500 mobile centres from 8:00 a.m. to 4:00 p.m. on 29 December. The campaign targets about 22.7 million children aged six to 59 months.",
-      "category": "Health",
-      "source_url": "https://www.prothomalo.com/bangladesh/6h5zjvl2ki",
-      "published_date": "2026-12-21"
+      "headline": "RAJUK demolishes about 300 Uttara shops and recovers 44 kathas of land",
+      "summary": "RAJUK demolished roughly 300 shops at Uttara's cooperative market and said it recovered 44 kathas of government land held after an earlier programme ended. Traders said they received too little time to remove goods and renewed demands for rehabilitation.",
+      "category": "Urban Affairs",
+      "source_url": "https://www.prothomalo.com/bangladesh/capital/hp4fz4zuyz",
+      "published_date": "2026-12-22"
     },
     {
-      "headline": "Government publishes 2027 education calendar with fewer holidays",
-      "summary": "The Education Ministry set 54 institutional holidays excluding weekends for 2027, 13 fewer than in the 2026 calendar. The schedule includes an 18-day Ramadan and Eid break when weekends are counted, and fixes dates for half-yearly, selection and annual examinations.",
+      "headline": "Approval for 80 Dhaka e-rickshaw charging stations cancelled after administrator intervenes",
+      "summary": "Prothom Alo reports that a DSCC executive gave preliminary consent for a private company to establish 80 e-rickshaw service and charging stations without government approval. The city administrator said he learned of the matter later and cancelled the consent; the Local Government Division issued the executive a show-cause notice.",
+      "category": "Governance",
+      "source_url": "https://www.prothomalo.com/bangladesh/capital/2h1ruc0ryh",
+      "published_date": "2026-12-22"
+    },
+    {
+      "headline": "Parents challenge rising private-school charges for the new academic year",
+      "summary": "Parents at several private schools reported new-year charges of roughly Tk 10,000–18,000, including session, development and tuition fees. Education officials said re-admission fees are prohibited and promised action where schools are proven to have exceeded permitted charges.",
       "category": "Education",
-      "source_url": "https://www.prothomalo.com/education/depnxuhttw",
-      "published_date": "2026-12-21"
+      "source_url": "https://www.prothomalo.com/education/e91etoizb0",
+      "published_date": "2026-12-22"
     },
     {
-      "headline": "Road disruption pushes southbound passengers back to Sadarghat launches",
-      "summary": "Passenger pressure increased at Dhaka's Sadarghat as bus traffic to Barishal and other southern districts was largely halted by road blockades. Travellers reported crowded launch decks and fully booked cabins as they shifted from Padma Bridge road routes to river transport.",
-      "category": "Transport",
-      "source_url": "https://www.prothomalo.com/bangladesh/capital/21x11gluib",
-      "published_date": "2026-12-21"
+      "headline": "Government discusses raising public-service entry age to 35 but makes no decision",
+      "summary": "The state minister for public administration met campaigners seeking a maximum entry age of 35 for government jobs and confirmed the issue had been discussed in cabinet. He said no formal decision had been taken; campaigners called for an official notification.",
+      "category": "Public Administration",
+      "source_url": "https://www.prothomalo.com/chakri/hj8quz7m93",
+      "published_date": "2026-12-22"
     },
     {
-      "headline": "Parliamentary caucus urges coordinated response to climate displacement",
-      "summary": "A parliamentary caucus steering committee recommended coordinated, practical and corruption-free field programmes for people displaced within Bangladesh by climate change. The meeting also reviewed an updated draft of the National Strategy on Internal Displacement Management 2027.",
-      "category": "Environment",
-      "source_url": "https://www.prothomalo.com/bangladesh/environment/ox49pxbe9k",
-      "published_date": "2026-12-21"
+      "headline": "Bangladesh gold price falls again to Tk 200,504 per bhori",
+      "summary": "The Bangladesh Jewellers Association reduced the price of 22-carat gold by Tk 3,148 to Tk 200,504 per bhori. It was the second reduction within days, bringing the combined fall since 19 December to Tk 6,297 per bhori.",
+      "category": "Economy",
+      "source_url": "https://www.prothomalo.com/business/industry/nx7uty8y6s",
+      "published_date": "2026-12-22"
     },
     {
-      "headline": "One killed and two injured after car crashes into Mirpur shop",
-      "summary": "A private car struck two pedestrians and entered a clothing shop in Mirpur's Benarasi Palli, killing a 17-year-old and injuring two people. Police seized the car, detained the driver and said they were checking whether he held a valid licence.",
-      "category": "Accident",
-      "source_url": "https://www.prothomalo.com/bangladesh/capital/xfbynzzyqp",
-      "published_date": "2026-12-21"
+      "headline": "CID says it has solved a 2008 Dhaka murder linked to a gambling dispute",
+      "summary": "The Criminal Investigation Department said renewed examination of an 18-year-old case identified suspects in Wahid's killing in Goran. CID alleges the dispute began over a mobile phone left after a gambling loss; one accused has given a statement before a court, according to investigators.",
+      "category": "Crime",
+      "source_url": "https://www.prothomalo.com/bangladesh/crime/wwahwbph7e",
+      "published_date": "2026-12-22"
     }
   ]
 }
