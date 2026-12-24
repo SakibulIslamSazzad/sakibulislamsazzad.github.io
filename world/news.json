@@ -1,85 +1,85 @@
 {
-  "updated_at_utc": "2026-12-23T11:56:42Z",
-  "notice": "Coverage window: December 22–23, 2026. The New York Times was inaccessible because of robots restrictions. No qualifying new major US/world report from The New Yorker was found in the window. WSJ's Trump chip-bill and Emirati crypto items use accessible publisher excerpts and are labeled excerpt only; its sanctions item is analysis.",
+  "updated_at_utc": "2026-12-24T12:01:10Z",
+  "notice": "Coverage window: December 23–24, 2026. The New York Times was inaccessible because of robots restrictions. The WSJ Cuba summary uses an accessible syndicated publisher excerpt and is labeled excerpt only. The two New Yorker entries are labeled analysis/commentary.",
   "stories": [
     {
-      "headline": "European intelligence services warn Russia's hybrid campaign will intensify",
-      "summary": "European governments expect more sophisticated Russian sabotage, cyberattacks and proxy operations in 2027, including attacks on targets linked to Ukraine's defense. Officials say Moscow is shifting toward higher-impact operations after failing to break European support for Kyiv.",
-      "category": "World · Security",
+      "headline": "United States and China extend their trade truce through July",
+      "summary": "Washington and Beijing agreed to extend their trade truce for six months, preventing a return to tariffs that previously reached 145 percent. The agreement now runs through July 10, 2027, despite new tensions over congressional chip-export restrictions.",
+      "category": "World Trade",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/23/danger-posed-by-russia-will-intensify-2027-european-governments-say/",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/23/trump-administration-extends-china-trade-truce/",
       "published_date": "2026-12-23"
     },
     {
-      "headline": "Trump rules out immediate Iran strike after meeting Eisenkot",
-      "summary": "After meeting Israel's new prime minister, Donald Trump said he had no immediate plan to attack Iran. The leaders also discussed Gaza, Hezbollah, Syria and US aid, while Trump signaled support for Israel's withdrawal from occupied Syrian territory.",
-      "category": "World · Diplomacy",
+      "headline": "White House opens channels for possible deals with incoming Democratic Congress",
+      "summary": "Chief of Staff Stephen Miller has authorized a small team to communicate with Democrats about potential legislation. The outreach follows midterm losses and voter frustration over living costs, though Democratic leaders plan to test the administration with targeted bills first.",
+      "category": "US Politics",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-      "published_date": "2026-12-22"
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "Ukraine's former military chief resigns as ambassador to Britain",
-      "summary": "Valeriy Zaluzhny unexpectedly resigned from his diplomatic post, renewing attention on his strained relationship with President Volodymyr Zelensky. The former armed-forces commander remains popular in Ukraine and is widely viewed as a possible future presidential candidate.",
-      "category": "World · Politics",
+      "headline": "Trump signs five-year farm bill and adds food-stamp fraud order",
+      "summary": "The $1.4 trillion legislation funds agricultural and nutrition programs while delaying changes that could have reduced SNAP benefits. Trump separately ordered the Agriculture Department to recover fraudulent payments from states, drawing criticism that the policy adds bureaucracy.",
+      "category": "US Policy",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/22/ukraines-war-hero-ambassador-uk-resigns-reopening-political-wounds/",
-      "published_date": "2026-12-22"
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/",
+      "published_date": "2026-12-23"
     },
     {
-      "headline": "China confirms first MERS cases in more than a decade",
-      "summary": "China reported three Middle East respiratory syndrome infections in Urumqi, including one death. None of the patients reported camel contact or recent travel, and health officials are investigating the source while monitoring hundreds of contacts.",
-      "category": "World · Health",
+      "headline": "SpaceX confirms it restricted Starlink service used by Ukrainian drones",
+      "summary": "SpaceX said it imposed speed limits after finding that some Starlink lines were being used for military drones without authorization, disrupting Ukrainian operations. Ukraine disputes that it violated contract terms, while SpaceX says it later eased some limits.",
+      "category": "World · Technology",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/22/china-reports-first-mers-virus-cases-over-decade/",
-      "published_date": "2026-12-22"
+      "source_url": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
+      "published_date": "2026-12-23"
     },
     {
-      "headline": "China and US allies oppose Washington's new chip-export restrictions",
-      "summary": "Beijing threatened retaliation against congressional legislation tightening advanced-chip controls, while European and Asian partners objected to provisions pressuring them to align their export rules with Washington. The measure awaits presidential action.",
-      "category": "Technology · World Trade",
+      "headline": "Experts question FDA authorization for experimental chlorine-dioxide cancer trial",
+      "summary": "The FDA allowed an early-stage study that would inject chlorine dioxide into tumors, while stressing that authorization is not approval of the treatment. Cancer specialists cited weak evidence and possible harm; some former regulators said a controlled safety study can be justified for patients without standard options.",
+      "category": "US Health",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/national-security/2026/12/22/china-europe-japan-hit-back-us-over-broad-chip-restrictions/",
-      "published_date": "2026-12-22"
+      "source_url": "https://www.washingtonpost.com/health/2026/12/24/experts-raise-alarm-after-fda-permits-trial-treat-cancer-with-bleach/",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "Incoming Senate chairman summons Hegseth for Iran-war hearings",
-      "summary": "Sen. Jack Reed said Defense Secretary Pete Hegseth and other senior Pentagon officials will be called to public hearings in January. The inquiry will examine the Iran war and defense contracting after two years without a dedicated public congressional hearing on the conflict.",
-      "category": "US Politics · National Security",
+      "headline": "Lawsuits challenge insurers' handling of sensitive portal data",
+      "summary": "Four class actions allege that major health insurers used tracking technology that potentially shared members' searches and activity with advertisers. The companies deny wrongdoing and seek dismissal; the cases may shape privacy rules for employer-sponsored health plans.",
+      "category": "US Health · Privacy",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/22/hegseth-summoned-congressional-testimony-iran-war/",
-      "published_date": "2026-12-22"
+      "source_url": "https://www.washingtonpost.com/health/2026/12/23/your-health-insurance-portal-may-not-be-so-private-lawsuits-allege/",
+      "published_date": "2026-12-23"
     },
     {
-      "headline": "Trump considers retreat from disputed Red Cross property sale",
-      "summary": "Trump said he might modify or abandon a $25 million sale of the Red Cross's historic Washington headquarters to his presidential-library foundation. Incoming Democratic committee chairs requested records and promised investigations over legality, valuation and potential self-dealing.",
+      "headline": "House Democrats hire senior counsel ahead of Trump investigations",
+      "summary": "Incoming House leaders selected former Justice Department official David O'Neil to direct their legal strategy as Democrats prepare oversight of deportations, the Iran war and Trump family business ties. Lawmakers have already demanded records concerning the proposed Red Cross headquarters sale.",
       "category": "US Politics · Oversight",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
-      "published_date": "2026-12-22"
-    },
-    {
-      "headline": "Trump warns chip-export bill could trigger a trade war",
-      "summary": "In the accessible WSJ excerpt, Trump said the unanimously approved restrictions could damage US chipmakers and provoke a wider trade conflict with China. He said he was reviewing the legislation but did not state whether he would sign or veto it.",
-      "category": "US Politics · Trade · Excerpt only",
-      "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/23/house-democrats-tap-high-powered-lawyer-brink-trump-probes/",
       "published_date": "2026-12-23"
     },
     {
-      "headline": "Emirati royal exits investment in Trump-linked crypto company",
-      "summary": "The accessible WSJ excerpt says an Emirati royal withdrew from a high-profile investment in World Liberty Financial ahead of expected Democratic scrutiny. A 49 percent stake was transferred to a trust overseen by a former US senator; the full article text was not accessible.",
-      "category": "Business · US Politics · Excerpt only",
+      "headline": "Trump administration considers military and covert options against Cuba",
+      "summary": "An accessible syndicated WSJ excerpt says officials are drafting options ranging from intensified economic pressure to attacks on weapons or senior regime figures. Deliberations remain preliminary, no decision has been made, and several senior advisers have warned that military action lacks a clear objective or exit plan.",
+      "category": "US Foreign Policy · Excerpt only",
       "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+      "source_url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "Analysis: United Nations turns to a caretaker amid leadership deadlock",
+      "summary": "Ishaan Tharoor examines the Security Council's failure to choose a successor to the secretary-general and its appointment of Catherine Pollard as a two-month caretaker. The analysis links the impasse to veto-power rivalry, financial strain and declining confidence in the UN's ability to manage conflicts.",
+      "category": "World · Analysis/Commentary",
+      "publisher": "The New Yorker",
+      "source_url": "https://www.newyorker.com/news/global-notes/the-fight-to-pick-a-new-united-nations-secretary-general",
       "published_date": "2026-12-23"
     },
     {
-      "headline": "Analysis: US sanctions are losing leverage over major adversaries",
-      "summary": "WSJ analysis argues that the expanding US sanctions regime has not stopped North Korea's nuclear buildup, Iran's nuclear ambitions, Russia's war in Ukraine or China's access to advanced chips. It describes a decline in the effectiveness of financial isolation and export controls.",
-      "category": "World Economy · Analysis",
-      "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f",
+      "headline": "Commentary: Mamdani's first year reshaped New York's political agenda",
+      "summary": "A New Yorker year-in-review argues that Mayor Zohran Mamdani's affordability platform anticipated themes Democrats later used in the midterms. The commentary weighs his influence as New York prepares to have both congressional party leaders drawn from the state.",
+      "category": "US Politics · Analysis/Commentary",
+      "publisher": "The New Yorker",
+      "source_url": "https://www.newyorker.com/culture/2026-in-review/a-year-in-zohran-mamdanis-new-york",
       "published_date": "2026-12-23"
     }
   ]
