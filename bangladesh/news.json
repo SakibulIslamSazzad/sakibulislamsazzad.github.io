@@ -1,69 +1,69 @@
 {
-  "updated_at_utc": "2026-12-23T01:02:28Z",
-  "notice": "Nine verified Prothom Alo Bengali reports published on 22 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed.",
+  "updated_at_utc": "2026-12-24T01:01:05Z",
+  "notice": "Nine verified Prothom Alo Bengali reports published on 23 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed.",
   "stories": [
     {
-      "headline": "Bangladesh Bank sends inspection teams to investigate cyberattacks at 12 banks",
-      "summary": "Bangladesh Bank formed 12 inspection teams to determine the nature and scale of recent cyberattacks and verify whether customer funds were removed. The central bank said banks had not reported customer losses so far, but the on-site checks would test the accuracy of those reports.",
+      "headline": "Court orders 663 S Alam-linked bank accounts unfrozen",
+      "summary": "A Dhaka special judge ordered 663 accounts linked to S Alam Group chairman Mohammad Saiful Alam and related entities unfrozen, with Tk 1,445.62 crore to be transferred to four group-company accounts at Janata Bank. The Anti-Corruption Commission sought the order, citing the need to keep factories operating and pay workers; allegations of money laundering against the group remain under investigation.",
       "category": "Banking",
-      "source_url": "https://www.prothomalo.com/business/bank/75l1bjjxzu",
-      "published_date": "2026-12-22"
+      "source_url": "https://www.prothomalo.com/bangladesh/6wh9xahg6q",
+      "published_date": "2026-12-23"
     },
     {
-      "headline": "Incendiary device thrown at former adviser Rizwana Hasan's Dhaka home",
-      "summary": "CCTV footage showed a masked person throwing a device toward Syeda Rizwana Hasan's Central Road residence shortly after 1:00 a.m., setting part of the gate alight. Hasan described it as a petrol bomb and said police responded after she reported the attack; no injuries were reported.",
+      "headline": "Election Commission bars politically affiliated staff from polling duties",
+      "summary": "Election Commission instructions for the first phase of Union Parishad polls say politically affiliated officials, employees and teachers cannot serve as polling officers. People related to candidates, employed by them now or previously, or whose neutrality is disputed must also be excluded or removed if identified after appointment.",
+      "category": "Elections",
+      "source_url": "https://www.prothomalo.com/politics/d8aqelptqj",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "Bangladesh Bank offers special loans for two months of garment wages",
+      "summary": "Export-oriented garment factories may borrow up to the equivalent of two months' wages under a new Bangladesh Bank facility. Funds must go directly to workers' bank or mobile-finance accounts, and eligible factories must export at least 80 percent of output and show three months of wage-payment records.",
+      "category": "Labour & Economy",
+      "source_url": "https://www.prothomalo.com/business/l4nyeysu6n",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "Bangladesh asks India to pause freight trains through Darshana-Gede",
+      "summary": "Bangladesh Railway asked its Indian counterpart to suspend all inbound freight trains on the Darshana-Gede route through 31 December, citing unavoidable circumstances. Its letter said India would be informed promptly when conditions permit the service to resume.",
+      "category": "Transport",
+      "source_url": "https://www.prothomalo.com/bangladesh/izdm3wy1vx",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "NCP alleges caretaker-government draft departs from July Charter",
+      "summary": "The National Citizen Party said a constitutional amendment committee's draft on the election-time caretaker system diverges from the July Charter consensus. In a statement, the party alleged the changes could enable election manipulation and called for the committee to be replaced and the referendum mandate implemented.",
+      "category": "Politics",
+      "source_url": "https://www.prothomalo.com/politics/v5rg1jst6x",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "Padma Bank depositors demand a clear repayment guarantee",
+      "summary": "More than 150 Padma Bank customers demonstrated outside Bangladesh Bank, asking regulators to keep the bank operating and publish a timetable for returning deposits. Bangladesh Bank has said liquidation is under consideration but no final decision has been made; the bank is under an appointed administrator.",
+      "category": "Banking",
+      "source_url": "https://www.prothomalo.com/business/bank/vthyf0k9wl",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "BGB fires at drone crossing into Bangladesh near Mujibnagar",
+      "summary": "Border Guard Bangladesh said its personnel fired two rounds at an Indian drone detected over Bangladeshi airspace near Mujibnagar at 8:10 p.m.; the drone then returned across the border. BGB said four extra platoons remain deployed and surveillance is continuing around the clock.",
+      "category": "Border Security",
+      "source_url": "https://www.prothomalo.com/bangladesh/district/y0pwbzt5b3",
+      "published_date": "2026-12-23"
+    },
+    {
+      "headline": "Two devices explode at labour minister's Sylhet residence; no injuries reported",
+      "summary": "CCTV showed two helmeted people arriving by motorcycle and throwing two objects into Labour Minister Ariful Haque Chowdhury's residence four seconds apart. No one was injured and no damage was reported; local BNP figures called them crude bombs, while police said they may have been small firecrackers and were investigating.",
       "category": "Public Safety",
-      "source_url": "https://www.prothomalo.com/bangladesh/capital/w9qgduzi1o",
-      "published_date": "2026-12-22"
+      "source_url": "https://www.prothomalo.com/bangladesh/district/5vplyw7okc",
+      "published_date": "2026-12-23"
     },
     {
-      "headline": "Court grants four-day remand for journalist J I Mamun in explosives case",
-      "summary": "A Dhaka court placed journalist Zahirul Islam Mamun on four days' remand in a case under anti-terrorism and explosives laws. Police alleged links to a November cocktail explosion, while his lawyer said he was not named in the case filing and argued that investigators had presented no evidence of wrongdoing.",
-      "category": "Justice",
-      "source_url": "https://www.prothomalo.com/bangladesh/zxozfm72jo",
-      "published_date": "2026-12-22"
-    },
-    {
-      "headline": "RAJUK demolishes about 300 Uttara shops and recovers 44 kathas of land",
-      "summary": "RAJUK demolished roughly 300 shops at Uttara's cooperative market and said it recovered 44 kathas of government land held after an earlier programme ended. Traders said they received too little time to remove goods and renewed demands for rehabilitation.",
-      "category": "Urban Affairs",
-      "source_url": "https://www.prothomalo.com/bangladesh/capital/hp4fz4zuyz",
-      "published_date": "2026-12-22"
-    },
-    {
-      "headline": "Approval for 80 Dhaka e-rickshaw charging stations cancelled after administrator intervenes",
-      "summary": "Prothom Alo reports that a DSCC executive gave preliminary consent for a private company to establish 80 e-rickshaw service and charging stations without government approval. The city administrator said he learned of the matter later and cancelled the consent; the Local Government Division issued the executive a show-cause notice.",
-      "category": "Governance",
-      "source_url": "https://www.prothomalo.com/bangladesh/capital/2h1ruc0ryh",
-      "published_date": "2026-12-22"
-    },
-    {
-      "headline": "Parents challenge rising private-school charges for the new academic year",
-      "summary": "Parents at several private schools reported new-year charges of roughly Tk 10,000–18,000, including session, development and tuition fees. Education officials said re-admission fees are prohibited and promised action where schools are proven to have exceeded permitted charges.",
-      "category": "Education",
-      "source_url": "https://www.prothomalo.com/education/e91etoizb0",
-      "published_date": "2026-12-22"
-    },
-    {
-      "headline": "Government discusses raising public-service entry age to 35 but makes no decision",
-      "summary": "The state minister for public administration met campaigners seeking a maximum entry age of 35 for government jobs and confirmed the issue had been discussed in cabinet. He said no formal decision had been taken; campaigners called for an official notification.",
-      "category": "Public Administration",
-      "source_url": "https://www.prothomalo.com/chakri/hj8quz7m93",
-      "published_date": "2026-12-22"
-    },
-    {
-      "headline": "Bangladesh gold price falls again to Tk 200,504 per bhori",
-      "summary": "The Bangladesh Jewellers Association reduced the price of 22-carat gold by Tk 3,148 to Tk 200,504 per bhori. It was the second reduction within days, bringing the combined fall since 19 December to Tk 6,297 per bhori.",
-      "category": "Economy",
-      "source_url": "https://www.prothomalo.com/business/industry/nx7uty8y6s",
-      "published_date": "2026-12-22"
-    },
-    {
-      "headline": "CID says it has solved a 2008 Dhaka murder linked to a gambling dispute",
-      "summary": "The Criminal Investigation Department said renewed examination of an 18-year-old case identified suspects in Wahid's killing in Goran. CID alleges the dispute began over a mobile phone left after a gambling loss; one accused has given a statement before a court, according to investigators.",
+      "headline": "Police arrest Matsyajibi League leader over arson-financing and intelligence-link allegations",
+      "summary": "Dhaka police arrested Awami Matsyajibi League central committee member Raju Lal Raut in Matuail. Police alleged he financed arson in the capital, had links to a foreign intelligence agency and engaged in provocative social-media activity; the report said further legal proceedings were being prepared.",
       "category": "Crime",
-      "source_url": "https://www.prothomalo.com/bangladesh/crime/wwahwbph7e",
-      "published_date": "2026-12-22"
+      "source_url": "https://www.prothomalo.com/bangladesh/crime/z65ztph8f4",
+      "published_date": "2026-12-23"
     }
   ]
 }
