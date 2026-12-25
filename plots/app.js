@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   const $ = id => document.getElementById(id);
-  const state = { files: [], active: 0, type: "line", synthetic: true, revision: 0, exportReady: false };
+  const state = { files: [], active: 0, type: "line", synthetic: true, revision: 0, exportReady: false, legendNames: new Map(), nextFileId: 0 };
   const palettes = {
     Viridis: ["#440154", "#482878", "#3e4989", "#31688e", "#26828e", "#1f9e89", "#35b779", "#6ece58", "#b5de2b", "#fde725"],
     Jet: ["#000080", "#0000ff", "#0080ff", "#00ffff", "#80ff80", "#ffff00", "#ff8000", "#ff0000", "#800000"],
@@ -18,6 +18,7 @@
   const numeric = id => Number($(id).value);
   const selectedY = () => [...$("y-columns").selectedOptions].map(option => Number(option.value));
   let renderTimer, rendering = false, renderAgain = false, exporting = false;
+  let legendSignature = "", currentLegendItems = [];
 
   function options() {
     return { delimiter: $("delimiter").value, header: $("header").value, decimal: $("decimal").value, skip: Math.max(0, Math.floor(numeric("skip-lines") || 0)) };
@@ -45,6 +46,41 @@
     if (exporting) { renderAgain = true; return; }
     clearTimeout(renderTimer);
     renderTimer = setTimeout(render, 120);
+  }
+
+  function updateLegendEditor(items, grid) {
+    currentLegendItems = items;
+    const signature = JSON.stringify(items.map(item => [item.key, item.defaultName]));
+    $("show-legend").disabled = grid || !items.length;
+    $("legend-fields").disabled = !$("show-legend").checked || grid;
+    $("reset-legend").disabled = grid || !items.length;
+    $("legend-hint").textContent = grid
+      ? "Heatmaps and surfaces use a colorbar. Edit its label under Typography & labels."
+      : items.length ? "Name each plotted series. Leave a field blank to use its column name." : "Legend fields appear when a series is plotted.";
+    if (signature !== legendSignature) {
+      legendSignature = signature;
+      $("legend-fields").replaceChildren();
+      items.forEach((item, index) => {
+        const label = document.createElement("label");
+        const caption = document.createElement("span"); caption.className = "legend-series-label";
+        const swatch = document.createElement("span"); swatch.className = "legend-swatch"; swatch.setAttribute("aria-hidden", "true");
+        const text = document.createElement("span"); text.textContent = `${index + 1}. ${item.defaultName}`;
+        caption.append(swatch, text);
+        const input = document.createElement("input");
+        input.type = "text"; input.maxLength = 160;
+        input.dataset.legendKey = item.key;
+        input.setAttribute("aria-label", `Legend name for series ${index + 1}: ${item.defaultName}`);
+        input.placeholder = item.defaultName;
+        input.value = state.legendNames.get(item.key) || "";
+        input.addEventListener("input", () => {
+          if (input.value.trim()) state.legendNames.set(item.key, input.value);
+          else state.legendNames.delete(item.key);
+          schedule();
+        });
+        label.append(caption, input); $("legend-fields").append(label);
+      });
+    }
+    $("legend-fields").querySelectorAll(".legend-swatch").forEach((swatch, index) => swatch.style.backgroundColor = items[index].color);
   }
 
   function populateColumns() {
@@ -214,6 +250,7 @@
       const active = state.files[state.active];
       $("empty-state").hidden = Boolean(active); $("plot").hidden = !active;
       if (!active) {
+        updateLegendEditor([], false);
         state.exportReady = false; $("figure-stats").textContent = "No data loaded";
         message(state.importErrors?.join(" ") || "Load a file or try an example.", Boolean(state.importErrors?.length)); return;
       }
@@ -231,7 +268,7 @@
       const size = fontSize * ptScale;
       const family = $("font-family").value + ($("font-family").value === "Times New Roman" || $("font-family").value === "Georgia" ? ", serif" : ", sans-serif");
       const font = { family, size, color: "#111c17", weight: $("bold").checked ? 700 : 400 };
-      const traces = [], xValues = [], yValues = [], warnings = [...(state.importErrors || [])];
+      const traces = [], legendItems = [], xValues = [], yValues = [], warnings = [...(state.importErrors || [])];
       let skipped = 0, points = 0;
       const colorscale = colorScale();
       const colorbar = { title: { text: safe($("z-label").value), font }, tickfont: font, thickness: 12, outlinewidth: 0 };
@@ -282,7 +319,11 @@
             points += validCount;
             for (let i = 0; i < rows.length; i++) if (rows[i].y !== null) { xValues.push(rows[i].x); yValues.push(rows[i].y); }
             const color = $("custom-color-enabled").checked ? $("custom-color").value : colorAt(totalTraces === 1 ? numeric("color-position") / 100 : 0.2 + 0.65 * index / Math.max(1, totalTraces - 1));
-            const name = safe((files.length > 1 ? file.name.replace(/\.[^.]+$/, "") + " · " : "") + file.parsed.headers[yColumn]);
+            if (!file.id) file.id = ++state.nextFileId;
+            const legendKey = `${file.id}:${yColumn}`;
+            const defaultName = (files.length > 1 ? file.name.replace(/\.[^.]+$/, "") + " · " : "") + file.parsed.headers[yColumn];
+            const name = safe(state.legendNames.get(legendKey) || defaultName);
+            legendItems.push({ key: legendKey, defaultName, color });
             const marker = { size: numeric("marker-size") * ptScale, color, opacity: 0.9 };
             const line = { width: numeric("line-width") * ptScale, color, dash: $("line-dash").value };
             if (type === "bar") traces.push({ type: "bar", x, y, name, marker: { color }, opacity: 0.95 });
@@ -293,6 +334,7 @@
         }
       }
       if (!traces.length) throw new Error("No plottable data with the selected columns and axis settings.");
+      updateLegendEditor(legendItems, grid);
       if (points > 200000 && !grid) throw new Error("More than 200,000 plotted points. Select fewer columns or split the file.");
       if (skipped) warnings.push(`${skipped.toLocaleString()} invalid, missing, or non-positive log-axis points excluded; line gaps preserved.`);
       const xaxis = axis("x", $("x-label").value, xValues, font, size, is3d);
@@ -373,6 +415,10 @@
   $("nm-preset").addEventListener("click", () => { $("x-multiplier").value = "1e9"; $("x-label").value = "Wavelength (nm)"; state.revision++; schedule(); });
   $("publication-preset").addEventListener("click", () => { $("font-family").value = "Arial"; $("font-size").value = "30"; $("bold").checked = true; $("line-width").value = "5"; $("colormap").value = "Viridis"; $("color-position").value = "65"; $("custom-color-enabled").checked = false; schedule(); });
   $("reset-view").addEventListener("click", () => { state.revision++; schedule(); });
+  $("reset-legend").addEventListener("click", () => {
+    for (const item of currentLegendItems) state.legendNames.delete(item.key);
+    legendSignature = ""; schedule();
+  });
   document.querySelectorAll(".style-panel input,.style-panel select,.data-transforms input,#x-column,#y-columns,#z-column,#overlay").forEach(input => input.addEventListener("input", () => { if (["x-column", "y-columns", "z-column", "x-multiplier", "y-multiplier", "normalize"].includes(input.id)) state.revision++; schedule(); }));
   document.querySelectorAll(".export").forEach(button => button.addEventListener("click", () => exportImage(button.dataset.format)));
   let lastWidth = 0;

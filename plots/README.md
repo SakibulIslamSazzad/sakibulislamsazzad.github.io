@@ -10,6 +10,7 @@ A build-free, client-side scientific plotting tool at `/plots/`.
 - Instrument metadata can be handled with automatic detection or explicit line skipping. Arbitrary binary/proprietary formats are not supported.
 - Numeric matrices or rectangular X/Y/Z grids for heatmaps and surfaces. Duplicate coordinates are rejected; missing cells remain empty. There is no interpolation.
 - Arial, Times New Roman and other installed fonts; font size in print points, bold, labels, tick spacing, log axes, limits, data scaling and optional normalization.
+- A Legend section with a show/hide checkbox and one custom name per plotted series. Names remain attached to their file and Y column when selecting columns, overlaying files or changing between line, scatter and bar plots. Blank fields restore automatic names; Reset legend names clears names for the displayed series. Heatmaps and surfaces use the existing colorbar label instead.
 - Viridis, Jet, Plasma, Inferno, Magma, Cividis, Turbo, RdBu, Blues and Greys. A single custom color is also available.
 - PNG, baseline uncompressed RGB TIFF and JPEG downloads, with pixel dimensions and 150/300/600 DPI density metadata. TIFF encoding is implemented locally in `export.js`.
 - Export rendering scales font sizes and line widths from points at the chosen DPI. Large exports are capped at 24 megapixels.

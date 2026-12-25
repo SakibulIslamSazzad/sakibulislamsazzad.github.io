@@ -6,24 +6,21 @@
   <meta name="theme-color" content="#163e35">
   <meta name="description" content="Make scientific plots from TXT and CSV data. Style line, scatter, bar, heatmap and 3D figures, then download PNG, TIFF or JPEG. Files stay in your browser.">
   <title>Plots — Scientific plotting by Md Sakibul Islam</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=legend-1">
   <script defer src="vendor/plotly-3.3.0.min.js"></script>
   <script defer src="parser.js"></script>
   <script defer src="export.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=legend-1"></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/" aria-label="Md Sakibul Islam home"><span class="brand-mark">λ</span> sakib.dev <span class="brand-divider">/</span> <strong>plots</strong></a>
-    <nav aria-label="Page navigation"><a href="#workspace">Plot studio</a><a href="#guide">File guide</a><a href="/">Back to website <span aria-hidden="true">↗</span></a></nav>
+    <nav aria-label="Page navigation"><a href="#workspace">Plot studio</a><a href="/">Back to website <span aria-hidden="true">↗</span></a></nav>
     <span class="local-badge"><i></i> Files stay on your device</span>
   </header>
 
   <main>
-    <section class="intro">
-      <div><p class="eyebrow">A SMALL TOOL FOR BIG IDEAS</p><h1>Your data.<br><em>A clearer picture.</em></h1></div>
-      <div class="intro-right"><p>From a raw spectrum to a figure worth sharing.<br>Import, explore, and export — all in your browser.</p><div class="intro-tags"><span>TXT / CSV / TSV</span><span>2D + 3D</span><span>PNG / TIFF / JPEG</span></div></div>
-    </section>
+    <h1 class="visually-hidden">Scientific plot studio</h1>
 
     <section id="workspace" class="workspace" aria-label="Scientific plot studio">
       <div class="workspace-heading"><div><span class="studio-dot"></span><strong>Plot studio</strong><span class="workspace-subtitle">Make it yours.</span></div><div class="sample-actions"><label for="example">Try an example</label><select id="example"><option value="spectrum">Spectrum</option><option value="bar">Bar chart</option><option value="matrix">Heatmap / surface</option><option value="3d">3D scatter</option></select><button id="load-example" class="button small">Load example</button></div></div>
@@ -77,7 +74,13 @@
             <div class="two-fields"><label>Line width<input id="line-width" type="number" min="0.5" max="15" step="0.5" value="3"></label><label>Marker size<input id="marker-size" type="number" min="1" max="30" value="7"></label></div>
             <label>Line style<select id="line-dash"><option value="solid">Solid</option><option value="dash">Dashed</option><option value="dot">Dotted</option><option value="dashdot">Dash-dot</option></select></label>
             <label class="check-label"><input id="line-markers" type="checkbox"> Show markers on lines</label>
-            <label class="check-label"><input id="show-grid" type="checkbox"> Grid lines</label><label class="check-label"><input id="show-legend" type="checkbox" checked> Legend</label><label class="check-label"><input id="reverse-colors" type="checkbox"> Reverse colormap</label>
+            <label class="check-label"><input id="show-grid" type="checkbox"> Grid lines</label><label class="check-label"><input id="reverse-colors" type="checkbox"> Reverse colormap</label>
+          </div></details>
+          <details id="legend-section" open><summary>Legend</summary><div class="field-grid">
+            <label class="check-label"><input id="show-legend" type="checkbox" checked> Show legend</label>
+            <p id="legend-hint" class="hint">Name each plotted series. Leave a field blank to use its column name.</p>
+            <fieldset id="legend-fields" aria-label="Legend names"></fieldset>
+            <button id="reset-legend" class="text-button" type="button">Reset legend names</button>
           </div></details>
           <details><summary>Axes & limits</summary><div class="field-grid"><div class="two-fields"><label>X minimum<input id="x-min" type="number" step="any" placeholder="Auto"></label><label>X maximum<input id="x-max" type="number" step="any" placeholder="Auto"></label></div><div class="two-fields"><label>Y minimum<input id="y-min" type="number" step="any" placeholder="Auto"></label><label>Y maximum<input id="y-max" type="number" step="any" placeholder="Auto"></label></div><div class="two-fields"><label>X tick step<input id="x-step" type="number" min="0" step="any" placeholder="Auto"></label><label>Y tick step<input id="y-step" type="number" min="0" step="any" placeholder="Auto"></label></div><label class="check-label"><input id="log-x" type="checkbox"> Logarithmic X</label><label class="check-label"><input id="log-y" type="checkbox"> Logarithmic Y</label><p class="hint">Tick steps apply to linear axes. Log axes require positive bounds.</p></div></details>
           <details open><summary>Image export</summary><div class="field-grid"><label>Filename<input id="export-name" type="text" value="my-figure" maxlength="100"></label><div class="two-fields"><label>Width (px)<input id="export-width" type="number" min="400" max="8000" step="100" value="2400"></label><label>Height (px)<input id="export-height" type="number" min="300" max="8000" step="100" value="1600"></label></div><label>Resolution metadata<select id="export-dpi"><option>150</option><option selected>300</option><option>600</option></select></label><p class="hint">Export keeps the preview’s proportions, font sizes and line widths. Pixel dimensions determine detail; DPI sets print size. Up to 24 megapixels.</p></div></details>
@@ -85,7 +88,6 @@
       </div>
     </section>
 
-    <section id="guide" class="guide"><div><p class="eyebrow">A FEW GOOD STARTING POINTS</p><h2>Bring the data.<br>Keep the control.</h2><p>No account. No upload server. Your files are read locally and disappear from this page when you close it.</p></div><div class="guide-cards"><article><span>01 / TABLES</span><h3>Columns, not complications.</h3><p>Comma, tab, semicolon, pipe, or whitespace-delimited text. Optional headers, quoted fields and scientific notation. Adjust import options for instrument metadata or decimal commas.</p></article><article><span>02 / GRIDS</span><h3>Give dimensions a little depth.</h3><p>Heatmaps and surfaces accept numeric matrices or X, Y, Z tables on a rectangular grid. Missing cells remain blank; duplicate grid coordinates are reported.</p></article><article><span>03 / FIGURES</span><h3>Make the last detail count.</h3><p>Set labels, axis limits, tick steps, typeface and colors. Pan, zoom, or rotate 3D views, then export PNG, lossless TIFF, or JPEG.</p></article></div></section>
   </main>
   <footer><a href="/">λ &nbsp; Md Sakibul Islam</a><span>Made for research. Open to everyone.</span><a href="https://github.com/sakibulislamsazzad/sakibulislamsazzad.github.io/tree/main/plots" target="_blank" rel="noreferrer">Source & documentation ↗</a></footer>
   <noscript>This plotting tool requires JavaScript. Enable it to read files and create figures.</noscript>
