@@ -1,86 +1,94 @@
 {
-  "updated_at_utc": "2026-12-24T12:01:10Z",
-  "notice": "Coverage window: December 23–24, 2026. The New York Times was inaccessible because of robots restrictions. The WSJ Cuba summary uses an accessible syndicated publisher excerpt and is labeled excerpt only. The two New Yorker entries are labeled analysis/commentary.",
+  "updated_at_utc": "2026-12-25T11:58:57Z",
+  "notice": "Primary coverage window: December 24–25, 2026. Three substantive items use the permitted 48-hour extension because of reduced Christmas publishing. The New York Times was inaccessible because of robots restrictions. The WSJ Cuba item uses an accessible syndicated publisher excerpt and is labeled excerpt only. The New Yorker and Washington Post opinion items are labeled commentary.",
   "stories": [
     {
-      "headline": "United States and China extend their trade truce through July",
-      "summary": "Washington and Beijing agreed to extend their trade truce for six months, preventing a return to tariffs that previously reached 145 percent. The agreement now runs through July 10, 2027, despite new tensions over congressional chip-export restrictions.",
+      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "summary": "Hours after a US-brokered 48-hour pause began, Kyiv reported Russian frontline attacks while Moscow alleged hundreds of Ukrainian drone operations. Both sides nevertheless described an overall reduction in combat intensity, and Russia paused major missile and bombing attacks.",
+      "category": "World · Security",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "Trump says he will sign chip-export restrictions but may narrow enforcement",
+      "summary": "Trump said he would sign legislation restricting advanced-chip exports after Congress approved it unanimously. He suggested implementation could distinguish between the most sophisticated processors and other chips, despite objections from China and US allies.",
+      "category": "US Politics · Technology",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "West Bank Christian community celebrates after church arson attack",
+      "summary": "Residents of Taybeh held Christmas services inside a partially burned church after masked attackers allegedly set tires alight and left anti-Christian graffiti. The town's Palestinian Christian community says settler violence and harassment have intensified.",
+      "category": "World · Religion",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
+      "published_date": "2026-12-25"
+    },
+    {
+      "headline": "United States and Brazil resolve ambassador dispute",
+      "summary": "Brazil agreed to receive US Ambassador Daniel Perez, while Washington restored Brazilian Ambassador Maria Luiza Viotti's visa. The reciprocal arrangement ends a months-long standoff that followed allegations of potential US interference in Brazil's presidential election.",
+      "category": "World · Diplomacy",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "Washington's attorney general challenges Trump's construction agenda",
+      "summary": "D.C. Attorney General Brian Schwalb has filed three lawsuits seeking to stop or alter Trump-backed projects, including a triumphal arch and proposed changes to East Potomac Park. He argues that the administration is bypassing legal protections affecting city residents.",
+      "category": "US Politics · 48-hour extension",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/24/why-dcs-top-lawyer-is-suing-stop-trumps-construction-projects/",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "Italy objects to American use of protected food names",
+      "summary": "Italian officials criticized provisions in the new US farm bill allowing American producers to market foods under names such as parmesan, gorgonzola and mortadella. Italy argues that the policy undermines European geographical-origin protections.",
       "category": "World Trade",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/23/trump-administration-extends-china-trade-truce/",
-      "published_date": "2026-12-23"
-    },
-    {
-      "headline": "White House opens channels for possible deals with incoming Democratic Congress",
-      "summary": "Chief of Staff Stephen Miller has authorized a small team to communicate with Democrats about potential legislation. The outreach follows midterm losses and voter frustration over living costs, though Democratic leaders plan to test the administration with targeted bills first.",
-      "category": "US Politics",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/",
       "published_date": "2026-12-24"
     },
     {
-      "headline": "Trump signs five-year farm bill and adds food-stamp fraud order",
-      "summary": "The $1.4 trillion legislation funds agricultural and nutrition programs while delaying changes that could have reduced SNAP benefits. Trump separately ordered the Agriculture Department to recover fraudulent payments from states, drawing criticism that the policy adds bureaucracy.",
-      "category": "US Policy",
+      "headline": "College Republican chapter adopts Christian-nationalist platform",
+      "summary": "The University of Missouri chapter amended its rules to promote Christianity, nationalism and other right-wing principles while ending elections for its leadership. The university distanced itself from the changes, which triggered criticism from Democrats and some Republicans.",
+      "category": "US Politics · 48-hour extension",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/",
-      "published_date": "2026-12-23"
-    },
-    {
-      "headline": "SpaceX confirms it restricted Starlink service used by Ukrainian drones",
-      "summary": "SpaceX said it imposed speed limits after finding that some Starlink lines were being used for military drones without authorization, disrupting Ukrainian operations. Ukraine disputes that it violated contract terms, while SpaceX says it later eased some limits.",
-      "category": "World · Technology",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
-      "published_date": "2026-12-23"
-    },
-    {
-      "headline": "Experts question FDA authorization for experimental chlorine-dioxide cancer trial",
-      "summary": "The FDA allowed an early-stage study that would inject chlorine dioxide into tumors, while stressing that authorization is not approval of the treatment. Cancer specialists cited weak evidence and possible harm; some former regulators said a controlled safety study can be justified for patients without standard options.",
-      "category": "US Health",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/health/2026/12/24/experts-raise-alarm-after-fda-permits-trial-treat-cancer-with-bleach/",
+      "source_url": "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/",
       "published_date": "2026-12-24"
     },
     {
-      "headline": "Lawsuits challenge insurers' handling of sensitive portal data",
-      "summary": "Four class actions allege that major health insurers used tracking technology that potentially shared members' searches and activity with advertisers. The companies deny wrongdoing and seek dismissal; the cases may shape privacy rules for employer-sponsored health plans.",
-      "category": "US Health · Privacy",
+      "headline": "Astronauts begin Christmas maintenance outside the International Space Station",
+      "summary": "NASA's Anil Menon and Canadian astronaut Joshua Kutryk started a series of spacewalks to replace a failed cooling-system pump. The station remained operational and its crew was safe while the repairs proceeded.",
+      "category": "Science",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/health/2026/12/23/your-health-insurance-portal-may-not-be-so-private-lawsuits-allege/",
-      "published_date": "2026-12-23"
+      "source_url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "House Democrats hire senior counsel ahead of Trump investigations",
-      "summary": "Incoming House leaders selected former Justice Department official David O'Neil to direct their legal strategy as Democrats prepare oversight of deportations, the Iran war and Trump family business ties. Lawmakers have already demanded records concerning the proposed Red Cross headquarters sale.",
-      "category": "US Politics · Oversight",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/23/house-democrats-tap-high-powered-lawyer-brink-trump-probes/",
-      "published_date": "2026-12-23"
-    },
-    {
-      "headline": "Trump administration considers military and covert options against Cuba",
-      "summary": "An accessible syndicated WSJ excerpt says officials are drafting options ranging from intensified economic pressure to attacks on weapons or senior regime figures. Deliberations remain preliminary, no decision has been made, and several senior advisers have warned that military action lacks a clear objective or exit plan.",
-      "category": "US Foreign Policy · Excerpt only",
+      "headline": "Trump administration weighs military and covert pressure against Cuba",
+      "summary": "An accessible syndicated WSJ excerpt says officials are considering options ranging from economic pressure to attacks on weapons or senior Cuban figures. No decision has been made, and senior advisers have warned that intervention lacks a clear objective, transition plan and exit strategy.",
+      "category": "US Foreign Policy · Excerpt only · 48-hour extension",
       "publisher": "WSJ",
       "source_url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
       "published_date": "2026-12-24"
     },
     {
-      "headline": "Analysis: United Nations turns to a caretaker amid leadership deadlock",
-      "summary": "Ishaan Tharoor examines the Security Council's failure to choose a successor to the secretary-general and its appointment of Catherine Pollard as a two-month caretaker. The analysis links the impasse to veto-power rivalry, financial strain and declining confidence in the UN's ability to manage conflicts.",
+      "headline": "Commentary: Pope Leo advances a more accommodating approach to families",
+      "summary": "Paul Elie examines a Vatican report urging clergy to listen without rushing to judge divorced Catholics, same-sex couples, unmarried partners and single parents. The commentary argues that Leo is extending Pope Francis's pastoral emphasis while leaving Catholic doctrine formally unchanged.",
       "category": "World · Analysis/Commentary",
       "publisher": "The New Yorker",
-      "source_url": "https://www.newyorker.com/news/global-notes/the-fight-to-pick-a-new-united-nations-secretary-general",
-      "published_date": "2026-12-23"
+      "source_url": "https://www.newyorker.com/news/the-lede/for-christmas-pope-leo-wants-to-show-families-a-bit-of-kindness",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "Commentary: Mamdani's first year reshaped New York's political agenda",
-      "summary": "A New Yorker year-in-review argues that Mayor Zohran Mamdani's affordability platform anticipated themes Democrats later used in the midterms. The commentary weighs his influence as New York prepares to have both congressional party leaders drawn from the state.",
-      "category": "US Politics · Analysis/Commentary",
-      "publisher": "The New Yorker",
-      "source_url": "https://www.newyorker.com/culture/2026-in-review/a-year-in-zohran-mamdanis-new-york",
-      "published_date": "2026-12-23"
+      "headline": "Commentary: Proposed AI regulator would answer directly to the president",
+      "summary": "A Washington Post opinion argues that Sam Altman's proposed federal AI agency could not operate as an insulated expert body after a Supreme Court ruling strengthened presidential removal power. The piece warns that authority over frontier models would therefore shift with each administration.",
+      "category": "Technology · Analysis/Commentary",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/opinions/2026/12/24/sam-altman-ai-agency-proposal-would-mean-presidential-control/",
+      "published_date": "2026-12-24"
     }
   ]
 }
