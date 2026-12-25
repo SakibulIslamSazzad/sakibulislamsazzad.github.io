@@ -1,69 +1,76 @@
 {
-  "updated_at_utc": "2026-12-24T01:01:05Z",
-  "notice": "Nine verified Prothom Alo Bengali reports published on 23 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed.",
+  "updated_at_utc": "2026-12-25T00:57:28Z",
+  "notice": "Ten verified Prothom Alo Bengali reports published on 24 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed.",
   "stories": [
     {
-      "headline": "Court orders 663 S Alam-linked bank accounts unfrozen",
-      "summary": "A Dhaka special judge ordered 663 accounts linked to S Alam Group chairman Mohammad Saiful Alam and related entities unfrozen, with Tk 1,445.62 crore to be transferred to four group-company accounts at Janata Bank. The Anti-Corruption Commission sought the order, citing the need to keep factories operating and pay workers; allegations of money laundering against the group remain under investigation.",
-      "category": "Banking",
-      "source_url": "https://www.prothomalo.com/bangladesh/6wh9xahg6q",
-      "published_date": "2026-12-23"
+      "headline": "Bangladesh signs agreement to buy J-10CE fighter aircraft from China",
+      "summary": "Bangladesh Air Force and China's National Aero-Technology Import and Export Corporation signed a government-to-government agreement for J-10CE multirole combat aircraft. ISPR described the deal as a milestone in the procurement process but did not disclose the number of aircraft, price or delivery schedule.",
+      "category": "Defence",
+      "source_url": "https://www.prothomalo.com/bangladesh/uclxjoe1ni",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "Election Commission bars politically affiliated staff from polling duties",
-      "summary": "Election Commission instructions for the first phase of Union Parishad polls say politically affiliated officials, employees and teachers cannot serve as polling officers. People related to candidates, employed by them now or previously, or whose neutrality is disputed must also be excluded or removed if identified after appointment.",
+      "headline": "Moderate earthquake centred in Netrakona felt across Bangladesh",
+      "summary": "An earthquake was felt in Dhaka and other parts of the country at about 11:23 a.m. The Bangladesh Meteorological Department measured it at magnitude 5.1 with an epicentre in Purbadhala, Netrakona; the USGS and EMSC reported magnitude 4.8 at a depth of 10 kilometres.",
+      "category": "Environment",
+      "source_url": "https://www.prothomalo.com/bangladesh/environment/4fq9hbwpfk",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "Bangladesh Bank says full digital banking will await cyber-security clearance",
+      "summary": "Bangladesh Bank said banks may restore digital services only in stages until the National Cyber Security Agency provides comprehensive clearance. The central bank warned that institutions could be held accountable for losses caused by failing to follow its security instructions.",
+      "category": "Banking",
+      "source_url": "https://www.prothomalo.com/business/bank/258janz8sy",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "Election Commission schedules second-phase voting in 1,076 union councils",
+      "summary": "The Election Commission set 4 February for second-phase voting in 1,076 union councils across 128 upazilas in 63 districts. Nominations close on 6 January, scrutiny will be held on 7–8 January, withdrawals close on 16 January and symbols will be allocated the following day.",
       "category": "Elections",
-      "source_url": "https://www.prothomalo.com/politics/d8aqelptqj",
-      "published_date": "2026-12-23"
+      "source_url": "https://www.prothomalo.com/politics/1p0bu6n663",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "Bangladesh Bank offers special loans for two months of garment wages",
-      "summary": "Export-oriented garment factories may borrow up to the equivalent of two months' wages under a new Bangladesh Bank facility. Funds must go directly to workers' bank or mobile-finance accounts, and eligible factories must export at least 80 percent of output and show three months of wage-payment records.",
-      "category": "Labour & Economy",
-      "source_url": "https://www.prothomalo.com/business/l4nyeysu6n",
-      "published_date": "2026-12-23"
+      "headline": "More than 57,000 nominations filed for first-phase union council polls",
+      "summary": "The Election Commission received 57,145 nominations for elections in 1,024 union councils: 6,365 for chair, 10,915 for reserved women's seats and 39,865 for general member posts. First-phase voting is scheduled for 21 January.",
+      "category": "Elections",
+      "source_url": "https://www.prothomalo.com/bangladesh/ceb2w0brhn",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "Bangladesh asks India to pause freight trains through Darshana-Gede",
-      "summary": "Bangladesh Railway asked its Indian counterpart to suspend all inbound freight trains on the Darshana-Gede route through 31 December, citing unavoidable circumstances. Its letter said India would be informed promptly when conditions permit the service to resume.",
-      "category": "Transport",
-      "source_url": "https://www.prothomalo.com/bangladesh/izdm3wy1vx",
-      "published_date": "2026-12-23"
+      "headline": "Anti-Corruption Commission reassigns 19 directors",
+      "summary": "The Anti-Corruption Commission reassigned or posted 19 directors, placing new directors in all eight divisional offices and changing leadership across several headquarters units. The office order took immediate effect and included new assignments for investigation, money-laundering and banking branches.",
+      "category": "Governance",
+      "source_url": "https://www.prothomalo.com/bangladesh/k3ea3kpcba",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "NCP alleges caretaker-government draft departs from July Charter",
-      "summary": "The National Citizen Party said a constitutional amendment committee's draft on the election-time caretaker system diverges from the July Charter consensus. In a statement, the party alleged the changes could enable election manipulation and called for the committee to be replaced and the referendum mandate implemented.",
-      "category": "Politics",
-      "source_url": "https://www.prothomalo.com/politics/v5rg1jst6x",
-      "published_date": "2026-12-23"
-    },
-    {
-      "headline": "Padma Bank depositors demand a clear repayment guarantee",
-      "summary": "More than 150 Padma Bank customers demonstrated outside Bangladesh Bank, asking regulators to keep the bank operating and publish a timetable for returning deposits. Bangladesh Bank has said liquidation is under consideration but no final decision has been made; the bank is under an appointed administrator.",
-      "category": "Banking",
-      "source_url": "https://www.prothomalo.com/business/bank/vthyf0k9wl",
-      "published_date": "2026-12-23"
-    },
-    {
-      "headline": "BGB fires at drone crossing into Bangladesh near Mujibnagar",
-      "summary": "Border Guard Bangladesh said its personnel fired two rounds at an Indian drone detected over Bangladeshi airspace near Mujibnagar at 8:10 p.m.; the drone then returned across the border. BGB said four extra platoons remain deployed and surveillance is continuing around the clock.",
-      "category": "Border Security",
-      "source_url": "https://www.prothomalo.com/bangladesh/district/y0pwbzt5b3",
-      "published_date": "2026-12-23"
-    },
-    {
-      "headline": "Two devices explode at labour minister's Sylhet residence; no injuries reported",
-      "summary": "CCTV showed two helmeted people arriving by motorcycle and throwing two objects into Labour Minister Ariful Haque Chowdhury's residence four seconds apart. No one was injured and no damage was reported; local BNP figures called them crude bombs, while police said they may have been small firecrackers and were investigating.",
+      "headline": "Special security deployed at churches for Christmas",
+      "summary": "The Special Response Battalion said it increased patrols, intelligence monitoring and checkpoints around churches and other public gathering points nationwide. Dog squads, bomb-disposal units and commandos were assigned to higher-risk sites, with CCTV and online monitoring also part of the plan.",
       "category": "Public Safety",
-      "source_url": "https://www.prothomalo.com/bangladesh/district/5vplyw7okc",
-      "published_date": "2026-12-23"
+      "source_url": "https://www.prothomalo.com/bangladesh/vys2imz52i",
+      "published_date": "2026-12-24"
     },
     {
-      "headline": "Police arrest Matsyajibi League leader over arson-financing and intelligence-link allegations",
-      "summary": "Dhaka police arrested Awami Matsyajibi League central committee member Raju Lal Raut in Matuail. Police alleged he financed arson in the capital, had links to a foreign intelligence agency and engaged in provocative social-media activity; the report said further legal proceedings were being prepared.",
+      "headline": "Twelve train services cancelled after derailment blocks northern rail route",
+      "summary": "Five coaches of the Dhaka–Dinajpur Drutajan Express derailed near Durlabhpur in Natore, blocking the Madhnagar–Atrai section and cutting northern rail links with the rest of the country. Bangladesh Railway cancelled 12 services while the obstruction remained.",
+      "category": "Transport",
+      "source_url": "https://www.prothomalo.com/amp/story/bangladesh/lnc8wn4vns",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "Explosions reported at four Dhaka locations; three arrested",
+      "summary": "Police reported crude-bomb explosions in Motijheel, Tejgaon, Mohakhali, Jatrabari and the Gulistan area between midnight and early afternoon, with one incident occurring beside a march by 20–25 Awami League activists. Three people were arrested over the Motijheel explosion; police attributed the incidents to activity surrounding the banned party's lockdown call.",
       "category": "Crime",
-      "source_url": "https://www.prothomalo.com/bangladesh/crime/z65ztph8f4",
-      "published_date": "2026-12-23"
+      "source_url": "https://www.prothomalo.com/bangladesh/crime/jk39kt9767",
+      "published_date": "2026-12-24"
+    },
+    {
+      "headline": "Rooppur resumes test supply of nuclear power to the national grid",
+      "summary": "Rooppur Nuclear Power Plant's first unit again began supplying electricity to the national grid on a test basis. The project director said 300–350 megawatts would be supplied intermittently through 31 December while reactor, turbine, generator and control systems undergo testing.",
+      "category": "Energy",
+      "source_url": "https://www.prothomalo.com/bangladesh/djqsh3m4hc",
+      "published_date": "2026-12-24"
     }
   ]
 }
