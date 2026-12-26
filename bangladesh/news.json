@@ -1,76 +1,76 @@
 {
-  "updated_at_utc": "2026-12-25T00:57:28Z",
-  "notice": "Ten verified Prothom Alo Bengali reports published on 24 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed.",
+  "updated_at_utc": "2026-12-26T00:56:34Z",
+  "notice": "Ten verified Prothom Alo Bengali reports published on 25 December 2026, all within the previous 24 hours. Bengali article text was accessible for every item; no English fallback or 48-hour extension was needed. One item was Prothom Alo's Bengali publication of reporting credited to Al Jazeera.",
   "stories": [
     {
-      "headline": "Bangladesh signs agreement to buy J-10CE fighter aircraft from China",
-      "summary": "Bangladesh Air Force and China's National Aero-Technology Import and Export Corporation signed a government-to-government agreement for J-10CE multirole combat aircraft. ISPR described the deal as a milestone in the procurement process but did not disclose the number of aircraft, price or delivery schedule.",
-      "category": "Defence",
-      "source_url": "https://www.prothomalo.com/bangladesh/uclxjoe1ni",
-      "published_date": "2026-12-24"
+      "headline": "Government raises security alert in border districts and on routes to Dhaka",
+      "summary": "Police in 32 border districts were placed on maximum alert, BGB deployment was increased and authorities ordered closer monitoring of road, rail and river travel toward Dhaka through 31 December. Officials said the measures were intended to prevent unauthorised entry, sudden gatherings and sabotage amid claims about Awami League leaders returning from India.",
+      "category": "National Security",
+      "source_url": "https://www.prothomalo.com/bangladesh/excptxy1b2",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "Moderate earthquake centred in Netrakona felt across Bangladesh",
-      "summary": "An earthquake was felt in Dhaka and other parts of the country at about 11:23 a.m. The Bangladesh Meteorological Department measured it at magnitude 5.1 with an epicentre in Purbadhala, Netrakona; the USGS and EMSC reported magnitude 4.8 at a depth of 10 kilometres.",
-      "category": "Environment",
-      "source_url": "https://www.prothomalo.com/bangladesh/environment/4fq9hbwpfk",
-      "published_date": "2026-12-24"
+      "headline": "Deaths of 51 Russian nationals at Rooppur raise worker-health questions",
+      "summary": "A Prothom Alo Bengali report credited to Al Jazeera said police records show at least 51 Russian nationals linked to the Rooppur project have died since construction began, including three engineers this month. Heart disease was the most commonly recorded cause; Rosatom said working conditions are challenging and announced expanded health screening.",
+      "category": "Health & Energy",
+      "source_url": "https://www.prothomalo.com/bangladesh/j5jj3nhrq7",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "Bangladesh Bank says full digital banking will await cyber-security clearance",
-      "summary": "Bangladesh Bank said banks may restore digital services only in stages until the National Cyber Security Agency provides comprehensive clearance. The central bank warned that institutions could be held accountable for losses caused by failing to follow its security instructions.",
+      "headline": "Ten state-owned banks receive 48,176 applications under loan-exit facility",
+      "summary": "Customers applied to settle Tk 24,081.16 crore in loans under Bangladesh Bank's one-time exit policy, according to a Financial Institutions Division report. The banks had resolved 26,343 applications and collected Tk 705.37 crore in cash, while 21,833 applications remained pending.",
       "category": "Banking",
-      "source_url": "https://www.prothomalo.com/business/bank/258janz8sy",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.prothomalo.com/amp/story/business%2Fbank%2Ffqzzeea7v2",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "Election Commission schedules second-phase voting in 1,076 union councils",
-      "summary": "The Election Commission set 4 February for second-phase voting in 1,076 union councils across 128 upazilas in 63 districts. Nominations close on 6 January, scrutiny will be held on 7–8 January, withdrawals close on 16 January and symbols will be allocated the following day.",
-      "category": "Elections",
-      "source_url": "https://www.prothomalo.com/politics/1p0bu6n663",
-      "published_date": "2026-12-24"
+      "headline": "BNP worker killed in cocktail explosion during Awami League march in Naria",
+      "summary": "Police and local BNP officials said auto-rickshaw driver Babul Majumdar was killed when assailants arriving with an Awami League march detonated crude bombs at Chakdh Bazar in Shariatpur. Separate clashes later occurred at Bhojeshwar Bazar, where two properties linked to Awami League figures were set on fire.",
+      "category": "Political Violence",
+      "source_url": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "More than 57,000 nominations filed for first-phase union council polls",
-      "summary": "The Election Commission received 57,145 nominations for elections in 1,024 union councils: 6,365 for chair, 10,915 for reserved women's seats and 39,865 for general member posts. First-phase voting is scheduled for 21 January.",
-      "category": "Elections",
-      "source_url": "https://www.prothomalo.com/bangladesh/ceb2w0brhn",
-      "published_date": "2026-12-24"
-    },
-    {
-      "headline": "Anti-Corruption Commission reassigns 19 directors",
-      "summary": "The Anti-Corruption Commission reassigned or posted 19 directors, placing new directors in all eight divisional offices and changing leadership across several headquarters units. The office order took immediate effect and included new assignments for investigation, money-laundering and banking branches.",
-      "category": "Governance",
-      "source_url": "https://www.prothomalo.com/bangladesh/k3ea3kpcba",
-      "published_date": "2026-12-24"
-    },
-    {
-      "headline": "Special security deployed at churches for Christmas",
-      "summary": "The Special Response Battalion said it increased patrols, intelligence monitoring and checkpoints around churches and other public gathering points nationwide. Dog squads, bomb-disposal units and commandos were assigned to higher-risk sites, with CCTV and online monitoring also part of the plan.",
-      "category": "Public Safety",
-      "source_url": "https://www.prothomalo.com/bangladesh/vys2imz52i",
-      "published_date": "2026-12-24"
-    },
-    {
-      "headline": "Twelve train services cancelled after derailment blocks northern rail route",
-      "summary": "Five coaches of the Dhaka–Dinajpur Drutajan Express derailed near Durlabhpur in Natore, blocking the Madhnagar–Atrai section and cutting northern rail links with the rest of the country. Bangladesh Railway cancelled 12 services while the obstruction remained.",
-      "category": "Transport",
-      "source_url": "https://www.prothomalo.com/amp/story/bangladesh/lnc8wn4vns",
-      "published_date": "2026-12-24"
-    },
-    {
-      "headline": "Explosions reported at four Dhaka locations; three arrested",
-      "summary": "Police reported crude-bomb explosions at several Dhaka locations between midnight and early afternoon, with one incident occurring beside a march by 20–25 Awami League activists. Three people were arrested over the Motijheel explosion; police attributed the incidents to activity surrounding the banned party's lockdown call.",
+      "headline": "Tenants forced out before Barguna house was set on fire",
+      "summary": "Tenants said 15–20 youths forced their family from a house owned by former Awami League local leader Abbas Hossain Montu Molla before setting it ablaze. Firefighters said their vehicle was obstructed en route; the owner blamed BNP members, BNP denied involvement and police said the perpetrators were unknown.",
       "category": "Crime",
-      "source_url": "https://www.prothomalo.com/bangladesh/crime/jk39kt9767",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.prothomalo.com/bangladesh/district/bp1e6apxqt",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "Rooppur resumes test supply of nuclear power to the national grid",
-      "summary": "Rooppur Nuclear Power Plant's first unit again began supplying electricity to the national grid on a test basis. The project director said 300–350 megawatts would be supplied intermittently through 31 December while reactor, turbine, generator and control systems undergo testing.",
-      "category": "Energy",
-      "source_url": "https://www.prothomalo.com/bangladesh/djqsh3m4hc",
-      "published_date": "2026-12-24"
+      "headline": "Police impersonation suspect arrested over alleged rape of teenage student",
+      "summary": "The Special Response Battalion arrested Shakil Ahmed, also known as Rubel, over allegations that he posed as a police officer, abducted and raped a 17-year-old madrasa student and stole her phone and money. SRB alleged he had used a false police identity to target women for years; the claims remain subject to investigation and court proceedings.",
+      "category": "Crime",
+      "source_url": "https://www.prothomalo.com/bangladesh/crime/reknj5mvkm",
+      "published_date": "2026-12-25"
+    },
+    {
+      "headline": "PSC says 52nd BCS circular will be issued by the end of December",
+      "summary": "The Public Service Commission confirmed that the 52nd Bangladesh Civil Service recruitment notice will be published within December. It has not decided whether the examination will be general or special, leaving applicants waiting for details on the cadre structure and available posts.",
+      "category": "Public Administration",
+      "source_url": "https://www.prothomalo.com/chakri/employment/vmv5jhc793",
+      "published_date": "2026-12-25"
+    },
+    {
+      "headline": "Twenty-nine citizens call for an end to unlawful detentions and political violence",
+      "summary": "A joint statement by 29 academics, rights advocates and other citizens alleged that people were being detained and handed to police without visible evidence, sometimes after mob assaults. They called for an immediate end to political violence and said no group should detain or physically abuse people outside legal and judicial processes.",
+      "category": "Human Rights",
+      "source_url": "https://www.prothomalo.com/bangladesh/ag98u92cqt",
+      "published_date": "2026-12-25"
+    },
+    {
+      "headline": "Police seek a second remand for actor Mahiya Mahi",
+      "summary": "Police asked a Dhaka court for seven more days to question actor Sharmin Akter Nipa, known as Mahiya Mahi, in an attempted-murder case filed with Uttara East police. Investigators said information from an earlier five-day remand still required verification; the report noted that she is 17 weeks pregnant.",
+      "category": "Justice",
+      "source_url": "https://www.prothomalo.com/amp/story/bangladesh%2Fhkdcq8us5k",
+      "published_date": "2026-12-25"
+    },
+    {
+      "headline": "Christmas prayers in Dhaka call for peace and communal harmony",
+      "summary": "Worshippers gathered at Holy Rosary Queen Church in Tejgaon for Christmas services led by Archbishop Bejoy N. D'Cruze. The congregation prayed for peace in Bangladesh and abroad, while families took part in religious music, devotional rites and Christmas greetings.",
+      "category": "Society",
+      "source_url": "https://www.prothomalo.com/bangladesh/gks807c0d4",
+      "published_date": "2026-12-25"
     }
   ]
 }
