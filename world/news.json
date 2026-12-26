@@ -1,94 +1,94 @@
 {
-  "updated_at_utc": "2026-12-25T11:58:57Z",
-  "notice": "Primary coverage window: December 24–25, 2026. Three substantive items use the permitted 48-hour extension because of reduced Christmas publishing. The New York Times was inaccessible because of robots restrictions. The WSJ Cuba item uses an accessible syndicated publisher excerpt and is labeled excerpt only. The New Yorker and Washington Post opinion items are labeled commentary.",
+  "updated_at_utc": "2026-12-26T12:10:00Z",
+  "notice": "Primary coverage window: December 25–26, 2026. Three items use the permitted 48-hour extension because Christmas publishing was limited. The New York Times was inaccessible because of robots restrictions. No qualifying accessible WSJ article was located in the 24–48 hour window. Washington Post stories carrying Associated Press bylines were read on the publisher’s accessible pages. The New Yorker item and the Cuba policy assessment are labeled analysis/commentary.",
   "stories": [
     {
-      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "summary": "Hours after a US-brokered 48-hour pause began, Kyiv reported Russian frontline attacks while Moscow alleged hundreds of Ukrainian drone operations. Both sides nevertheless described an overall reduction in combat intensity, and Russia paused major missile and bombing attacks.",
+      "headline": "Russian strike hits Kyiv hours after Christmas ceasefire expires",
+      "summary": "Ukrainian authorities said a Russian missile strike killed one person and hospitalized 13 soon after the US-backed 48-hour truce ended. Kyiv also reported an overnight barrage of ballistic missiles and 73 drones, while Finland investigated another suspected Russian airspace violation.",
       "category": "World · Security",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.washingtonpost.com/world/2026/12/26/russia-ukraine-war-christmas-ceasefire-truce-missiles/0195cd9a-0107-11f2-80de-af242cb53285_story.html",
+      "published_date": "2026-12-26"
     },
     {
-      "headline": "Trump says he will sign chip-export restrictions but may narrow enforcement",
-      "summary": "Trump said he would sign legislation restricting advanced-chip exports after Congress approved it unanimously. He suggested implementation could distinguish between the most sophisticated processors and other chips, despite objections from China and US allies.",
-      "category": "US Politics · Technology",
+      "headline": "Congo Ebola outbreak surpasses 7,000 deaths",
+      "summary": "Government data recorded 7,021 deaths among 13,946 confirmed cases in Congo’s fastest-growing Ebola outbreak. Violence in eastern provinces has obstructed containment and health workers, with more than 130 attacks reported against medical facilities since May.",
+      "category": "World · Health",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.washingtonpost.com/world/2026/12/26/congo-ebola-outbreak/1b0cb306-0111-11f2-80de-af242cb53285_story.html",
+      "published_date": "2026-12-26"
     },
     {
-      "headline": "West Bank Christian community celebrates after church arson attack",
-      "summary": "Residents of Taybeh held Christmas services inside a partially burned church after masked attackers allegedly set tires alight and left anti-Christian graffiti. The town's Palestinian Christian community says settler violence and harassment have intensified.",
-      "category": "World · Religion",
+      "headline": "Boko Haram attack kills 56 Chadian soldiers",
+      "summary": "Chad’s army said militants attacked a patrol in the Lake Chad region, killing 56 soldiers and wounding 145. The military also reported that more than 200 Boko Haram fighters died in the clash; those battlefield figures were not independently confirmed in the report.",
+      "category": "World · Security",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/26/chad-boko-haram-soldiers-killed/3936cb66-0105-11f2-80de-af242cb53285_story.html",
+      "published_date": "2026-12-26"
+    },
+    {
+      "headline": "South Korea advances nuclear-submarine plan as US fuel talks stall",
+      "summary": "President Lee Jae Myung said Seoul has funded detailed planning for its first nuclear-powered submarine. The project still depends on an unresolved agreement to obtain enriched uranium from the United States, with working-level talks expected to resume next year.",
+      "category": "World · Defense",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/world/2026/12/26/south-korea-us-nuclear-submarine-fuel/6a2cfca8-0115-11f2-80de-af242cb53285_story.html",
+      "published_date": "2026-12-26"
+    },
+    {
+      "headline": "Justice Department seeks sensitive Texas voter records",
+      "summary": "Federal attorneys said they plan to examine whether Texas disenfranchised voters after 500,000 registration applications were delayed before the midterms. The requested material includes voting histories and an unredacted voter roll containing birth dates and partial identification numbers.",
+      "category": "US Politics · 48-hour extension",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/",
       "published_date": "2026-12-25"
     },
     {
-      "headline": "United States and Brazil resolve ambassador dispute",
-      "summary": "Brazil agreed to receive US Ambassador Daniel Perez, while Washington restored Brazilian Ambassador Maria Luiza Viotti's visa. The reciprocal arrangement ends a months-long standoff that followed allegations of potential US interference in Brazil's presidential election.",
+      "headline": "Analysis: Washington increases pressure on Cuba without a clear transition plan",
+      "summary": "The Post reports that the Trump administration has expanded sanctions, military activity and discussions of possible intervention while remaining undecided about Cuba’s political future. Secretary of State Marco Rubio describes regime change as a process, and officials differ over the risks of military action.",
+      "category": "US Foreign Policy · Analysis · 48-hour extension",
+      "publisher": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com/national-security/2026/12/25/trump-has-spent-two-years-weakening-cubas-government-now-what/",
+      "published_date": "2026-12-25"
+    },
+    {
+      "headline": "Trinidad and Tobago withdraws diplomats from Cuba",
+      "summary": "Prime Minister Kamla Persad-Bissessar’s government immediately downgraded relations with Havana amid concern over possible US military intervention. Washington welcomed the decision, while Cuba called it submission to American policy; consular relations remain in place.",
       "category": "World · Diplomacy",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.washingtonpost.com/world/2026/12/25/cuba-us-military-intervention-trinidad-tobago/5db0e026-009c-11f2-80de-af242cb53285_story.html",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "Washington's attorney general challenges Trump's construction agenda",
-      "summary": "D.C. Attorney General Brian Schwalb has filed three lawsuits seeking to stop or alter Trump-backed projects, including a triumphal arch and proposed changes to East Potomac Park. He argues that the administration is bypassing legal protections affecting city residents.",
-      "category": "US Politics · 48-hour extension",
+      "headline": "Christmas charity crowd crush kills at least 19 in Nigeria",
+      "summary": "Police said 19 people died and 12 were injured while crowds gathered for food and other aid at an event in Calabar. The cause was not immediately clear; Amnesty International linked the disaster to worsening poverty and food insecurity.",
+      "category": "World · Society",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/politics/2026/12/24/why-dcs-top-lawyer-is-suing-stop-trumps-construction-projects/",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.washingtonpost.com/world/2026/12/25/nigeria-stampede-christmas-charity/d567f98c-007a-11f2-80de-af242cb53285_story.html",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "Italy objects to American use of protected food names",
-      "summary": "Italian officials criticized provisions in the new US farm bill allowing American producers to market foods under names such as parmesan, gorgonzola and mortadella. Italy argues that the policy undermines European geographical-origin protections.",
-      "category": "World Trade",
+      "headline": "Pakistan closes Al Jazeera’s Islamabad bureau",
+      "summary": "Pakistan said the broadcaster lacked valid operating permits after a dispute over its description of militants involved in a deadly mining-camp attack. Al Jazeera called the closure an escalation against press freedom and demanded that it be reversed.",
+      "category": "World · Media",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.washingtonpost.com/world/2026/12/25/pakistan-al-jazeera-permit-attack-coverage-islamabad/bee9b8ce-009f-11f2-80de-af242cb53285_story.html",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "College Republican chapter adopts Christian-nationalist platform",
-      "summary": "The University of Missouri chapter amended its rules to promote Christianity, nationalism and other right-wing principles while ending elections for its leadership. The university distanced itself from the changes, which triggered criticism from Democrats and some Republicans.",
-      "category": "US Politics · 48-hour extension",
+      "headline": "Christian residents return to an Idlib village after years of displacement",
+      "summary": "More than 100 worshippers attended Christmas Mass in al-Quniyah as residents described a substantial postwar return. Local committees have restored most homes and farmland seized during Syria’s civil war, although some property disputes and wider security concerns remain.",
+      "category": "World · Religion",
       "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.washingtonpost.com/world/2026/12/25/syria-idlib-christians-christmas-seized-properties/0d61c246-0080-11f2-80de-af242cb53285_story.html",
+      "published_date": "2026-12-25"
     },
     {
-      "headline": "Astronauts begin Christmas maintenance outside the International Space Station",
-      "summary": "NASA's Anil Menon and Canadian astronaut Joshua Kutryk started a series of spacewalks to replace a failed cooling-system pump. The station remained operational and its crew was safe while the repairs proceeded.",
-      "category": "Science",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "published_date": "2026-12-24"
-    },
-    {
-      "headline": "Trump administration weighs military and covert pressure against Cuba",
-      "summary": "An accessible syndicated WSJ excerpt says officials are considering options ranging from economic pressure to attacks on weapons or senior Cuban figures. No decision has been made, and senior advisers have warned that intervention lacks a clear objective, transition plan and exit strategy.",
-      "category": "US Foreign Policy · Excerpt only · 48-hour extension",
-      "publisher": "WSJ",
-      "source_url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
-      "published_date": "2026-12-24"
-    },
-    {
-      "headline": "Commentary: Pope Leo advances a more accommodating approach to families",
-      "summary": "Paul Elie examines a Vatican report urging clergy to listen without rushing to judge divorced Catholics, same-sex couples, unmarried partners and single parents. The commentary argues that Leo is extending Pope Francis's pastoral emphasis while leaving Catholic doctrine formally unchanged.",
-      "category": "World · Analysis/Commentary",
+      "headline": "Commentary: Christmas hope exists alongside political coercion",
+      "summary": "Vinson Cunningham reflects on the Nativity’s setting under tyrannical rule and connects private sources of hope with public violence and political power in the United States. The essay ranges across culture, religion and the country’s 250th-anniversary year.",
+      "category": "US Culture · Analysis/Commentary · 48-hour extension",
       "publisher": "The New Yorker",
-      "source_url": "https://www.newyorker.com/news/the-lede/for-christmas-pope-leo-wants-to-show-families-a-bit-of-kindness",
-      "published_date": "2026-12-24"
-    },
-    {
-      "headline": "Commentary: Proposed AI regulator would answer directly to the president",
-      "summary": "A Washington Post opinion argues that Sam Altman's proposed federal AI agency could not operate as an insulated expert body after a Supreme Court ruling strengthened presidential removal power. The piece warns that authority over frontier models would therefore shift with each administration.",
-      "category": "Technology · Analysis/Commentary",
-      "publisher": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com/opinions/2026/12/24/sam-altman-ai-agency-proposal-would-mean-presidential-control/",
-      "published_date": "2026-12-24"
+      "source_url": "https://www.newyorker.com/culture/2026-in-review/a-christmas-reflection-on-private-miracles-and-public-tyranny",
+      "published_date": "2026-12-25"
     }
   ]
 }
